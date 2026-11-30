@@ -927,3 +927,11 @@
     padding-left: 0;
   }
 }
+
+/* --- named cards (layout hooks; also what the launch film's capture tracks) ------------------------- */
+
+.askCard,
+.traceCard,
+.answerCard {
+  min-width: 0;
+}

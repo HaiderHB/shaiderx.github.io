@@ -1,0 +1,61 @@
+<template>
+  <!-- Float launch film: every line of text except the two statements and the end card. Captions-local time = film
+       time. One cue at a time, one line, <= 8 words, on screen >= max(2.5, 0.5 + 0.6 x words) s and <= 7 s; each cue
+       starts on the cut of its shot. Labels sit under the headline. -->
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1920" data-height="1080">
+    <div id="cap-band-hook" class="clip" data-start="0" data-duration="4.5" data-track-index="0" data-layout-ignore><div class="kit-band kit-band2"></div></div>
+    <div id="cap-band" class="clip" data-start="10.5" data-duration="57.8" data-track-index="0" data-layout-ignore><div class="kit-band kit-band2"></div></div>
+    <div id="cap-chapters" class="clip kit-chapters" data-start="0" data-duration="68.3" data-track-index="2"
+      data-kit-chapters="The problem:0|One question:10.5|Approval:35.8|Evals:49.3" data-layout-ignore></div>
+
+    <div id="cap-hook" class="clip kit-cap kit-cap3 kit-hook" data-start="0" data-duration="4.5" data-track-index="1">
+      <div class="kit-cap-head">Ask why spend *jumped*. See proof.</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Prototype for Float · example run</span></div>
+    </div>
+
+    <div id="cap-h1" class="clip kit-cap kit-cap3" data-start="10.5" data-duration="6.8" data-track-index="1">
+      <div class="kit-cap-head">It plans, then calls *typed tools*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Recorded run, replayed faster</span></div>
+    </div>
+    <div id="cap-h2" class="clip kit-cap kit-cap3" data-start="17.3" data-duration="6.0" data-track-index="1">
+      <div class="kit-cap-head">Every figure is computed in *code*</div>
+    </div>
+    <div id="cap-h3" class="clip kit-cap kit-cap3" data-start="23.3" data-duration="6.5" data-track-index="1">
+      <div class="kit-cap-head">Tap any number to see its *charges*</div>
+    </div>
+    <div id="cap-h4" class="clip kit-cap kit-cap3" data-start="29.8" data-duration="6.0" data-track-index="1">
+      <div class="kit-cap-head">Mostly one annual renewal, plus *new tools*</div>
+    </div>
+    <div id="cap-f1" class="clip kit-cap kit-cap3" data-start="35.8" data-duration="7.0" data-track-index="1">
+      <div class="kit-cap-head">Nothing changes until you *approve*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Simulated card change</span></div>
+    </div>
+    <div id="cap-f2" class="clip kit-cap kit-cap3" data-start="42.8" data-duration="6.5" data-track-index="1">
+      <div class="kit-cap-head">A retry cannot apply it *twice*</div>
+    </div>
+    <div id="cap-e1" class="clip kit-cap kit-cap3" data-start="49.3" data-duration="6.5" data-track-index="1">
+      <div class="kit-cap-head">15 questions, graded against answers from *code*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Precomputed eval, Nov 30</span></div>
+    </div>
+    <div id="cap-e2" class="clip kit-cap kit-cap3" data-start="55.8" data-duration="6.5" data-track-index="1">
+      <div class="kit-cap-head">It shows where it *failed*, too</div>
+    </div>
+    <div id="cap-proof" class="clip kit-cap kit-cap3 kit-proof" data-start="62.3" data-duration="6" data-track-index="1">
+      <div class="kit-stats">
+        <span class="kit-stat"><span class="kit-stat-n">15/15</span><span class="kit-stat-l">eval questions pass</span></span>
+        <span class="kit-stat"><span class="kit-stat-n">$0.003</span><span class="kit-stat-l">per question</span></span>
+      </div>
+      <div class="kit-hood">An LLM plans and calls typed tools · code computes every number</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      Kit.captions.animate(tl, "captions");
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>
