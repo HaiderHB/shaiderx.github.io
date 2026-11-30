@@ -364,7 +364,7 @@ function FixRow({ flagItem, fix, onFix }) {
 
   if (fix) {
     return (
-      <li className={styles.fixRow} data-done>
+      <li className={styles.fixRow} data-done data-kit={`fix-${item.id}`}>
         <span className={styles.fixIcon}>
           <FiCheck aria-hidden />
         </span>

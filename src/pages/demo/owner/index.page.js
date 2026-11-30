@@ -408,6 +408,7 @@ export default function OwnerDemo() {
             <div className={styles.photoCol}>
               <div
                 className={styles.photoFit}
+                data-kit="photofit"
                 style={{ '--ar': photo.width / photo.height, '--maxH': '560px' }}
               >
                 <DocumentScan
@@ -656,20 +657,6 @@ export default function OwnerDemo() {
                       favourite: sampleFavourite,
                     })}
                   />
-                  <EmailPreview
-                    subject={personalise(draft.data.draft.emailSubject, {
-                      name: sampleName,
-                      favourite: sampleFavourite,
-                    })}
-                    preview={personalise(draft.data.draft.emailPreview, {
-                      name: sampleName,
-                      favourite: sampleFavourite,
-                    })}
-                    body={personalise(draft.data.draft.emailBody, {
-                      name: sampleName,
-                      favourite: sampleFavourite,
-                    })}
-                  />
                   <ApprovalCard
                     data-kit="approval"
                     title={`Win-back: ${segment.label.toLowerCase()}`}
@@ -700,6 +687,20 @@ export default function OwnerDemo() {
                     Simulated: personalised for one sample customer; no text or email
                     leaves this page.
                   </p>
+                  <EmailPreview
+                    subject={personalise(draft.data.draft.emailSubject, {
+                      name: sampleName,
+                      favourite: sampleFavourite,
+                    })}
+                    preview={personalise(draft.data.draft.emailPreview, {
+                      name: sampleName,
+                      favourite: sampleFavourite,
+                    })}
+                    body={personalise(draft.data.draft.emailBody, {
+                      name: sampleName,
+                      favourite: sampleFavourite,
+                    })}
+                  />
                 </>
               ) : (
                 <div className={styles.messagesEmpty}>
@@ -724,40 +725,42 @@ export default function OwnerDemo() {
             title="15 menu photos, a gold price list for each"
             lede={`Precomputed eval, ${RECORDED}: each photo went through the same route as the page, and every dish and price was compared with the menu it was made from. A menu passes when every dish is found and no wrong price could go live unflagged.`}
           />
-          <StatGrid className={styles.evalStats}>
-            <StatTile
-              tone="accent"
-              label="Menus passed"
-              value={`${s.passed}/${s.menus}`}
-              icon={<FiCheckCircle />}
-            />
-            <StatTile
-              label="Dishes found"
-              value={`${s.found}/${s.items}`}
-              note="item recall 100%"
-            />
-            <StatTile
-              label="Prices exact"
-              value={`${s.pricesRight}/${s.found}`}
-              note={`${((s.pricesRight / s.found) * 100).toFixed(1)}% exact match`}
-            />
-            <StatTile
-              label="Wrong prices that went live"
-              value={s.silent}
-              note={`${s.caught} wrong read, flagged`}
-              icon={<FiShield />}
-            />
-            <StatTile
-              label="Median read"
-              value={(s.medianMs / 1000).toFixed(1)}
-              unit="s"
-            />
-            <StatTile
-              label="Cost per menu"
-              value={`$${s.medianCostUsd.toFixed(4)}`}
-              note={`$${s.totalCostUsd.toFixed(2)} for all 15`}
-            />
-          </StatGrid>
+          <div data-kit="evalstats">
+            <StatGrid className={styles.evalStats}>
+              <StatTile
+                tone="accent"
+                label="Menus passed"
+                value={`${s.passed}/${s.menus}`}
+                icon={<FiCheckCircle />}
+              />
+              <StatTile
+                label="Dishes found"
+                value={`${s.found}/${s.items}`}
+                note="item recall 100%"
+              />
+              <StatTile
+                label="Prices exact"
+                value={`${s.pricesRight}/${s.found}`}
+                note={`${((s.pricesRight / s.found) * 100).toFixed(1)}% exact match`}
+              />
+              <StatTile
+                label="Wrong prices that went live"
+                value={s.silent}
+                note={`${s.caught} wrong read, flagged`}
+                icon={<FiShield />}
+              />
+              <StatTile
+                label="Median read"
+                value={(s.medianMs / 1000).toFixed(1)}
+                unit="s"
+              />
+              <StatTile
+                label="Cost per menu"
+                value={`$${s.medianCostUsd.toFixed(4)}`}
+                note={`$${s.totalCostUsd.toFixed(2)} for all 15`}
+              />
+            </StatGrid>
+          </div>
           <div className={styles.evalGrid}>
             <EvalCases
               cases={EVAL.cases}
@@ -779,6 +782,7 @@ export default function OwnerDemo() {
               </CardHead>
               <div
                 className={styles.photoFit}
+                data-kit="casephoto"
                 style={{
                   '--ar': imageFor(evalCase.id).width / imageFor(evalCase.id).height,
                   '--maxH': '300px',
