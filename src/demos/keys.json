@@ -240,5 +240,19 @@
       "created": "2026-11-22",
       "expires": "2027-01-06"
     }
+  ],
+  "float": [
+    {
+      "hash": "d29862cde2c9018676122798d8b4facf2770c28ed4246f88406c8536627ca2c2",
+      "label": "Float engineering (Griffin Keglevich / Rob Khazzam) / 2026-11-30",
+      "created": "2026-11-30",
+      "expires": "2027-01-14"
+    },
+    {
+      "hash": "ce6234bb5a10597d475da449bf9572e1de33cfbf85059d0be81814ea8082f4c3",
+      "label": "float review (Haider)",
+      "created": "2026-11-30",
+      "expires": "2027-01-14"
+    }
   ]
 }
