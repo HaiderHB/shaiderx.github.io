@@ -1,0 +1,266 @@
+{
+ "recorded": "2026-11-30",
+ "runs": {
+  "regulars": {
+   "runId": "camp_xcRCxR4K",
+   "segment": "regulars",
+   "offers": {
+    "regulars": {
+     "choice": "favourite",
+     "probabilities": {
+      "dessert": 0.23,
+      "pct15": 0.15,
+      "delivery": 0.03,
+      "favourite": 0.59
+     },
+     "confidence": 0.45
+    },
+    "occasional": {
+     "choice": "pct15",
+     "probabilities": {
+      "dessert": 0.25,
+      "pct15": 0.43,
+      "delivery": 0.03,
+      "favourite": 0.29
+     },
+     "confidence": 0.24
+    },
+    "once": {
+     "choice": "pct15",
+     "probabilities": {
+      "dessert": 0.14,
+      "pct15": 0.56,
+      "delivery": 0.02,
+      "favourite": 0.28
+     },
+     "confidence": 0.41
+    }
+   },
+   "decideMs": 148,
+   "offerId": "favourite",
+   "code": "MISSYOU5",
+   "draft": {
+    "smsBody": "{first_name}, it's Rosa. We miss you. $5 off your favourite dish with code MISSYOU5 until Dec 14.",
+    "sms": "{first_name}, it's Rosa. We miss you. $5 off your favourite dish with code MISSYOU5 until Dec 14. nrosa.example/order Reply STOP to opt out",
+    "emailSubject": "We miss you at Nonna Rosa's",
+    "emailPreview": "A little something for your next visit, {first_name}. $5 off your favourite dish.",
+    "emailBody": "Hi {first_name},\n\nIt's been a while since we've seen you at Nonna Rosa's. We hope you've been well. I was thinking about your usual order of {favourite} and wanted to send a little welcome back.\n\nPlease enjoy $5 off that dish on your next visit. Just use the code MISSYOU5 when you order online by December 14.\n\nWe'd love to cook for you again soon.\n\nRosa\n\nOrder here: {order_link}"
+   },
+   "checks": [
+    {
+     "id": "sms-length",
+     "label": "Text fits one SMS",
+     "status": "pass",
+     "detail": "137 of 160 characters with a long name filled in"
+    },
+    {
+     "id": "opt-out",
+     "label": "Text has the opt-out",
+     "status": "pass",
+     "detail": "\"Reply STOP to opt out\""
+    },
+    {
+     "id": "offer",
+     "label": "Offer and code as decided",
+     "status": "pass",
+     "detail": "$5 off their usual, code MISSYOU5, ends Dec 14"
+    },
+    {
+     "id": "menu",
+     "label": "Only real dishes",
+     "status": "pass",
+     "detail": "Uses each customer’s usual dish"
+    },
+    {
+     "id": "prices",
+     "label": "No invented prices",
+     "status": "pass",
+     "detail": "Every amount is on the menu or in the offer"
+    },
+    {
+     "id": "email-length",
+     "label": "Email is short",
+     "status": "pass",
+     "detail": "69 words, subject 27 characters"
+    }
+   ],
+   "rounds": 1,
+   "ms": 11883,
+   "totalMs": 12038
+  },
+  "occasional": {
+   "runId": "camp_wTEVI4Vo",
+   "segment": "occasional",
+   "offers": {
+    "regulars": {
+     "choice": "favourite",
+     "probabilities": {
+      "dessert": 0.23,
+      "pct15": 0.15,
+      "delivery": 0.03,
+      "favourite": 0.59
+     },
+     "confidence": 0.45
+    },
+    "occasional": {
+     "choice": "pct15",
+     "probabilities": {
+      "dessert": 0.25,
+      "pct15": 0.43,
+      "delivery": 0.03,
+      "favourite": 0.29
+     },
+     "confidence": 0.24
+    },
+    "once": {
+     "choice": "pct15",
+     "probabilities": {
+      "dessert": 0.14,
+      "pct15": 0.56,
+      "delivery": 0.02,
+      "favourite": 0.28
+     },
+     "confidence": 0.41
+    }
+   },
+   "decideMs": 148,
+   "offerId": "pct15",
+   "code": "COMEBACK15",
+   "draft": {
+    "smsBody": "{first_name}, it's Rosa. We miss you. Come back for 15% off with code COMEBACK15 by Dec 14.",
+    "sms": "{first_name}, it's Rosa. We miss you. Come back for 15% off with code COMEBACK15 by Dec 14. nrosa.example/order Reply STOP to opt out",
+    "emailSubject": "We miss you at Nonna Rosa's",
+    "emailPreview": "A warm hello and 15% off your next order, just for you.",
+    "emailBody": "Dear {first_name},\n\nIt's Rosa here. We've been thinking about you and noticed it's been a while since we've seen you. I hope you and yours are well. I remember how much you enjoy our {favourite} – it's always a pleasure to prepare it for you.\n\nTo welcome you back, please use code COMEBACK15 for 15% off your next order. This offer is my way of saying thank you and is valid until Dec 14. You can place your order directly at {order_link}.\n\nWe'd love to serve you again soon.\n\nRosa"
+   },
+   "checks": [
+    {
+     "id": "sms-length",
+     "label": "Text fits one SMS",
+     "status": "pass",
+     "detail": "131 of 160 characters with a long name filled in"
+    },
+    {
+     "id": "opt-out",
+     "label": "Text has the opt-out",
+     "status": "pass",
+     "detail": "\"Reply STOP to opt out\""
+    },
+    {
+     "id": "offer",
+     "label": "Offer and code as decided",
+     "status": "pass",
+     "detail": "15% off, code COMEBACK15, ends Dec 14"
+    },
+    {
+     "id": "menu",
+     "label": "Only real dishes",
+     "status": "pass",
+     "detail": "Uses each customer’s usual dish"
+    },
+    {
+     "id": "prices",
+     "label": "No invented prices",
+     "status": "pass",
+     "detail": "Every amount is on the menu or in the offer"
+    },
+    {
+     "id": "email-length",
+     "label": "Email is short",
+     "status": "pass",
+     "detail": "90 words, subject 27 characters"
+    }
+   ],
+   "rounds": 1,
+   "ms": 6815,
+   "totalMs": 6820
+  },
+  "once": {
+   "runId": "camp_NCl0SK2-",
+   "segment": "once",
+   "offers": {
+    "regulars": {
+     "choice": "favourite",
+     "probabilities": {
+      "dessert": 0.23,
+      "pct15": 0.15,
+      "delivery": 0.03,
+      "favourite": 0.59
+     },
+     "confidence": 0.45
+    },
+    "occasional": {
+     "choice": "pct15",
+     "probabilities": {
+      "dessert": 0.25,
+      "pct15": 0.43,
+      "delivery": 0.03,
+      "favourite": 0.29
+     },
+     "confidence": 0.24
+    },
+    "once": {
+     "choice": "pct15",
+     "probabilities": {
+      "dessert": 0.14,
+      "pct15": 0.56,
+      "delivery": 0.02,
+      "favourite": 0.28
+     },
+     "confidence": 0.41
+    }
+   },
+   "decideMs": 148,
+   "offerId": "pct15",
+   "code": "TRYAGAIN15",
+   "draft": {
+    "smsBody": "{first_name}, it's Rosa. We miss you. Take 15% off your next order with code TRYAGAIN15 before Dec 14.",
+    "sms": "{first_name}, it's Rosa. We miss you. Take 15% off your next order with code TRYAGAIN15 before Dec 14. nrosa.example/order Reply STOP to opt out",
+    "emailSubject": "We miss you at Nonna Rosa's",
+    "emailPreview": "A warm hello and 15% off your next order, {first_name}. Your favourite, {favourite}, is waiting.",
+    "emailBody": "Hi {first_name},\n\nIt's Rosa. I was looking over the books and noticed it's been a while since we last served you. I hope you and yours are well.\n\nTo welcome you back, please take 15% off your next order with code TRYAGAIN15. It expires Dec 14. I remember you often enjoyed our {favourite}—it's still made just the same.\n\nWe'd love to see you again soon. You can place your order here: {order_link}\n\nWarmly,\nRosa"
+   },
+   "checks": [
+    {
+     "id": "sms-length",
+     "label": "Text fits one SMS",
+     "status": "pass",
+     "detail": "142 of 160 characters with a long name filled in"
+    },
+    {
+     "id": "opt-out",
+     "label": "Text has the opt-out",
+     "status": "pass",
+     "detail": "\"Reply STOP to opt out\""
+    },
+    {
+     "id": "offer",
+     "label": "Offer and code as decided",
+     "status": "pass",
+     "detail": "15% off, code TRYAGAIN15, ends Dec 14"
+    },
+    {
+     "id": "menu",
+     "label": "Only real dishes",
+     "status": "fixed",
+     "detail": "Uses each customer’s usual dish"
+    },
+    {
+     "id": "prices",
+     "label": "No invented prices",
+     "status": "pass",
+     "detail": "Every amount is on the menu or in the offer"
+    },
+    {
+     "id": "email-length",
+     "label": "Email is short",
+     "status": "pass",
+     "detail": "74 words, subject 27 characters"
+    }
+   ],
+   "rounds": 2,
+   "ms": 21396,
+   "totalMs": 21398
+  }
+ }
+}

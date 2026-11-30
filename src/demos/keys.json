@@ -240,5 +240,19 @@
       "created": "2026-11-22",
       "expires": "2027-01-06"
     }
+  ],
+  "owner": [
+    {
+      "hash": "34bb4ee91321b63f5f18fba6210fd680f45211b4fc6f58cd068274258f8cd9ae",
+      "label": "Owner.com engineering / 2026-11-30",
+      "created": "2026-11-30",
+      "expires": "2027-01-14"
+    },
+    {
+      "hash": "555f3caaabdf0c892b77216ac6d8ca298af5dd5c299f628d18b664e3c033e5f1",
+      "label": "owner review (Haider)",
+      "created": "2026-11-30",
+      "expires": "2027-01-14"
+    }
   ]
 }
