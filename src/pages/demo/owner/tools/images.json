@@ -1,0 +1,62 @@
+{
+  "nonna": {
+    "width": 1250,
+    "height": 1882
+  },
+  "lumbre": {
+    "width": 1250,
+    "height": 1409
+  },
+  "ginger": {
+    "width": 1050,
+    "height": 893
+  },
+  "juniper": {
+    "width": 1250,
+    "height": 1091
+  },
+  "saffron": {
+    "width": 1250,
+    "height": 1246
+  },
+  "koen": {
+    "width": 1000,
+    "height": 980
+  },
+  "heron": {
+    "width": 1250,
+    "height": 1241
+  },
+  "smoke": {
+    "width": 1250,
+    "height": 800
+  },
+  "olive": {
+    "width": 900,
+    "height": 605
+  },
+  "basil": {
+    "width": 1250,
+    "height": 1118
+  },
+  "brickyard": {
+    "width": 1250,
+    "height": 976
+  },
+  "pho": {
+    "width": 1250,
+    "height": 1095
+  },
+  "harbor": {
+    "width": 1250,
+    "height": 1415
+  },
+  "maple": {
+    "width": 560,
+    "height": 402
+  },
+  "seoul": {
+    "width": 1250,
+    "height": 958
+  }
+}

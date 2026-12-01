@@ -1,0 +1,503 @@
+{
+ "summary": {
+  "recorded": "2026-11-30",
+  "menus": 15,
+  "passed": 15,
+  "items": 175,
+  "found": 175,
+  "pricesRight": 174,
+  "wrong": 1,
+  "caught": 1,
+  "silent": 0,
+  "falseFlags": 5,
+  "options": 28,
+  "optionHits": 28,
+  "medianMs": 2195,
+  "medianCostUsd": 0.00237,
+  "totalCostUsd": 0.0376
+ },
+ "cases": [
+  {
+   "id": "nonna",
+   "restaurant": "Nonna Rosa's Trattoria",
+   "layout": "classic",
+   "hard": "Phone photo at an angle; a coffee ring on one price; a market-price dish; pizza in two sizes",
+   "sample": true,
+   "gold": 18,
+   "found": 18,
+   "pricesRight": 18,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 1,
+   "flagged": 2,
+   "options": 4,
+   "optionHits": 4,
+   "pass": true,
+   "ms": 3319,
+   "costUsd": 0.00394,
+   "tokens": {
+    "inputTokens": 1468,
+    "outputTokens": 1399
+   },
+   "misses": [],
+   "flags": [
+    {
+     "item": "Linguine alle Vongole",
+     "field": "price",
+     "code": "market",
+     "text": "Market price: set today’s price"
+    },
+    {
+     "item": "Veal Saltimbocca",
+     "field": "price",
+     "code": "unsure",
+     "text": "Price is partially obscured by a water drop graphic."
+    }
+   ]
+  },
+  {
+   "id": "lumbre",
+   "restaurant": "Taquería La Lumbre",
+   "layout": "chalk",
+   "hard": "Handwritten chalkboard; add-ons as a side note",
+   "sample": true,
+   "gold": 13,
+   "found": 13,
+   "pricesRight": 13,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "options": 0,
+   "optionHits": 0,
+   "pass": true,
+   "ms": 2331,
+   "costUsd": 0.00264,
+   "tokens": {
+    "inputTokens": 1446,
+    "outputTokens": 881
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "ginger",
+   "restaurant": "Lucky Ginger Noodle House",
+   "layout": "twocol",
+   "hard": "Two tight columns with dot leaders, shot at a steep angle; one market price",
+   "sample": true,
+   "gold": 17,
+   "found": 17,
+   "pricesRight": 17,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 1,
+   "options": 1,
+   "optionHits": 1,
+   "pass": true,
+   "ms": 2772,
+   "costUsd": 0.00334,
+   "tokens": {
+    "inputTokens": 1441,
+    "outputTokens": 1164
+   },
+   "misses": [],
+   "flags": [
+    {
+     "item": "Garlic Pea Shoots",
+     "field": "price",
+     "code": "market",
+     "text": "Market price: set today’s price"
+    }
+   ]
+  },
+  {
+   "id": "juniper",
+   "restaurant": "Juniper Street Diner",
+   "layout": "grid",
+   "hard": "Laminated card with a glare spot; prices like $9.99",
+   "sample": true,
+   "gold": 12,
+   "found": 12,
+   "pricesRight": 12,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 1,
+   "flagged": 1,
+   "options": 1,
+   "optionHits": 1,
+   "pass": true,
+   "ms": 2330,
+   "costUsd": 0.00261,
+   "tokens": {
+    "inputTokens": 1446,
+    "outputTokens": 869
+   },
+   "misses": [],
+   "flags": [
+    {
+     "item": "Country Benedict",
+     "field": "price",
+     "code": "unsure",
+     "text": "The price has red overlaying or washout making the first digit faint."
+    }
+   ]
+  },
+  {
+   "id": "saffron",
+   "restaurant": "Saffron Table",
+   "layout": "pricecol",
+   "hard": "Prices in a far-right column, wide gap from the names",
+   "sample": false,
+   "gold": 12,
+   "found": 12,
+   "pricesRight": 12,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 2,
+   "flagged": 2,
+   "options": 0,
+   "optionHits": 0,
+   "pass": true,
+   "ms": 2063,
+   "costUsd": 0.00236,
+   "tokens": {
+    "inputTokens": 1450,
+    "outputTokens": 769
+   },
+   "misses": [],
+   "flags": [
+    {
+     "item": "Tandoori Chicken",
+     "field": "price",
+     "code": "outlier",
+     "text": "$18 vs $3.50 typical in Tandoor & Breads"
+    },
+    {
+     "item": "Plain Naan",
+     "field": "price",
+     "code": "outlier",
+     "text": "$3 vs $11 typical in Tandoor & Breads"
+    }
+   ]
+  },
+  {
+   "id": "koen",
+   "restaurant": "Kōen Sushi Bar",
+   "layout": "pricecol",
+   "hard": "Small type; prices with one decimal (\"7.5\")",
+   "sample": false,
+   "gold": 13,
+   "found": 13,
+   "pricesRight": 13,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "options": 0,
+   "optionHits": 0,
+   "pass": true,
+   "ms": 2160,
+   "costUsd": 0.00237,
+   "tokens": {
+    "inputTokens": 1450,
+    "outputTokens": 775
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "heron",
+   "restaurant": "Blue Heron Café",
+   "layout": "sizes",
+   "hard": "Handwriting on kraft paper; a size table (12 oz / 16 oz)",
+   "sample": false,
+   "gold": 11,
+   "found": 11,
+   "pricesRight": 11,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 1,
+   "options": 4,
+   "optionHits": 4,
+   "pass": true,
+   "ms": 2394,
+   "costUsd": 0.00261,
+   "tokens": {
+    "inputTokens": 1450,
+    "outputTokens": 868
+   },
+   "misses": [],
+   "flags": [
+    {
+     "item": "Cappuccino",
+     "field": "options",
+     "code": "unsure",
+     "text": "16 oz price is a dash."
+    }
+   ]
+  },
+  {
+   "id": "smoke",
+   "restaurant": "Smoke & Pine BBQ",
+   "layout": "grid",
+   "hard": "Steep low-angle shot; meats priced per half pound",
+   "sample": false,
+   "gold": 10,
+   "found": 10,
+   "pricesRight": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "options": 1,
+   "optionHits": 1,
+   "pass": true,
+   "ms": 1911,
+   "costUsd": 0.00214,
+   "tokens": {
+    "inputTokens": 1427,
+    "outputTokens": 684
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "olive",
+   "restaurant": "Olive & Thyme",
+   "layout": "twocol",
+   "hard": "Out-of-focus photo of a two-column menu",
+   "sample": false,
+   "gold": 11,
+   "found": 11,
+   "pricesRight": 10,
+   "wrong": 1,
+   "caught": 1,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 1,
+   "options": 0,
+   "optionHits": 0,
+   "pass": true,
+   "ms": 2195,
+   "costUsd": 0.00214,
+   "tokens": {
+    "inputTokens": 1441,
+    "outputTokens": 682
+   },
+   "misses": [
+    {
+     "name": "Grilled Octopus",
+     "section": "Mains",
+     "gold": 24,
+     "found": true,
+     "read": "Grilled Octopus",
+     "price": null,
+     "priceText": "",
+     "priceOk": false,
+     "flagged": true,
+     "flags": [
+      "unsure"
+     ],
+     "flagText": "Price is blurred out or missing on the menu image.",
+     "options": 0,
+     "optionHits": 0
+    }
+   ],
+   "flags": [
+    {
+     "item": "Grilled Octopus",
+     "field": "price",
+     "code": "unsure",
+     "text": "Price is blurred out or missing on the menu image."
+    }
+   ]
+  },
+  {
+   "id": "basil",
+   "restaurant": "Golden Basil",
+   "layout": "classic",
+   "hard": "Hard shadow across half the page; protein choices as add-ons",
+   "sample": false,
+   "gold": 12,
+   "found": 12,
+   "pricesRight": 12,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "options": 0,
+   "optionHits": 0,
+   "pass": true,
+   "ms": 1960,
+   "costUsd": 0.00226,
+   "tokens": {
+    "inputTokens": 1446,
+    "outputTokens": 731
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "brickyard",
+   "restaurant": "Brickyard Pizza Co.",
+   "layout": "sizes",
+   "hard": "A price table with three size columns",
+   "sample": false,
+   "gold": 8,
+   "found": 8,
+   "pricesRight": 8,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "options": 10,
+   "optionHits": 10,
+   "pass": true,
+   "ms": 2272,
+   "costUsd": 0.00257,
+   "tokens": {
+    "inputTokens": 1434,
+    "outputTokens": 856
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "pho",
+   "restaurant": "Phở Saigon Corner",
+   "layout": "pricecol",
+   "hard": "Item numbers (P1, V2) next to prices; Vietnamese diacritics",
+   "sample": false,
+   "gold": 10,
+   "found": 10,
+   "pricesRight": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "options": 4,
+   "optionHits": 4,
+   "pass": true,
+   "ms": 2243,
+   "costUsd": 0.00248,
+   "tokens": {
+    "inputTokens": 1446,
+    "outputTokens": 819
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "harbor",
+   "restaurant": "Harbor Fish Shack",
+   "layout": "below",
+   "hard": "Two market-price items; prices on their own line",
+   "sample": false,
+   "gold": 9,
+   "found": 9,
+   "pricesRight": 9,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 2,
+   "options": 1,
+   "optionHits": 1,
+   "pass": true,
+   "ms": 1870,
+   "costUsd": 0.00202,
+   "tokens": {
+    "inputTokens": 1446,
+    "outputTokens": 634
+   },
+   "misses": [],
+   "flags": [
+    {
+     "item": "Oysters",
+     "field": "price",
+     "code": "market",
+     "text": "Market price: set today’s price"
+    },
+    {
+     "item": "Lobster Roll",
+     "field": "price",
+     "code": "market",
+     "text": "Market price: set today’s price"
+    }
+   ]
+  },
+  {
+   "id": "maple",
+   "restaurant": "Maple & Main Bakery",
+   "layout": "grid",
+   "hard": "Low-resolution image (560 px wide)",
+   "sample": false,
+   "gold": 9,
+   "found": 9,
+   "pricesRight": 9,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "options": 0,
+   "optionHits": 0,
+   "pass": true,
+   "ms": 1742,
+   "costUsd": 0.00189,
+   "tokens": {
+    "inputTokens": 1453,
+    "outputTokens": 582
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "seoul",
+   "restaurant": "Seoul Bowl",
+   "layout": "below",
+   "hard": "Two columns with each price on the line under its description",
+   "sample": false,
+   "gold": 10,
+   "found": 10,
+   "pricesRight": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 1,
+   "flagged": 1,
+   "options": 2,
+   "optionHits": 2,
+   "pass": true,
+   "ms": 2087,
+   "costUsd": 0.00219,
+   "tokens": {
+    "inputTokens": 1463,
+    "outputTokens": 699
+   },
+   "misses": [],
+   "flags": [
+    {
+     "item": "Kimchi",
+     "field": "price",
+     "code": "outlier",
+     "text": "$4 vs $13 typical in Shareables"
+    }
+   ]
+  }
+ ]
+}

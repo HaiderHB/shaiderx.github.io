@@ -1,0 +1,940 @@
+{
+ "nonna": {
+  "recorded": "2026-11-30",
+  "menu": {
+   "restaurant": "Nonna Rosa's Trattoria",
+   "sections": [
+    {
+     "id": "antipasti",
+     "name": "ANTIPASTI",
+     "note": "",
+     "items": [
+      {
+       "id": "antipasti--arancini",
+       "name": "Arancini",
+       "description": "saffron risotto, mozzarella, marinara",
+       "priceText": "12",
+       "price": 12,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "antipasti--burrata",
+       "name": "Burrata",
+       "description": "heirloom tomato, basil oil, grilled bread",
+       "priceText": "16",
+       "price": 16,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "antipasti--calamari-fritti",
+       "name": "Calamari Fritti",
+       "description": "lemon aioli, Calabrian chili",
+       "priceText": "15",
+       "price": 15,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "antipasti--insalata-rosa",
+       "name": "Insalata Rosa",
+       "description": "little gem, shaved fennel, orange, pecorino",
+       "priceText": "13",
+       "price": 13,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "pasta",
+     "name": "PASTA",
+     "note": "Gluten-free pasta available +3",
+     "items": [
+      {
+       "id": "pasta--cacio-e-pepe",
+       "name": "Cacio e Pepe",
+       "description": "tonnarelli, pecorino romano, black pepper",
+       "priceText": "19",
+       "price": 19,
+       "options": [
+        {
+         "name": "Gluten-free pasta",
+         "priceText": "+3",
+         "price": 3,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "pasta--rigatoni-alla-vodka",
+       "name": "Rigatoni alla Vodka",
+       "description": "tomato cream, Calabrian chili - add burrata +5",
+       "priceText": "21",
+       "price": 21,
+       "options": [
+        {
+         "name": "Add burrata",
+         "priceText": "+5",
+         "price": 5,
+         "ok": true,
+         "from": "model"
+        },
+        {
+         "name": "Gluten-free pasta",
+         "priceText": "+3",
+         "price": 3,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "pasta--tagliatelle-bolognese",
+       "name": "Tagliatelle Bolognese",
+       "description": "beef & pork ragù, parmigiano",
+       "priceText": "23",
+       "price": 23,
+       "options": [
+        {
+         "name": "Gluten-free pasta",
+         "priceText": "+3",
+         "price": 3,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "pasta--lasagna-della-nonna",
+       "name": "Lasagna della Nonna",
+       "description": "seven layers, béchamel, Sunday sauce",
+       "priceText": "24",
+       "price": 24,
+       "options": [
+        {
+         "name": "Gluten-free pasta",
+         "priceText": "+3",
+         "price": 3,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "pasta--linguine-alle-vongole",
+       "name": "Linguine alle Vongole",
+       "description": "littleneck clams, garlic, white wine",
+       "priceText": "MP",
+       "price": null,
+       "options": [
+        {
+         "name": "Gluten-free pasta",
+         "priceText": "+3",
+         "price": 3,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": [
+        {
+         "field": "price",
+         "code": "market",
+         "text": "Market price: set today’s price"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pizza",
+     "name": "PIZZA",
+     "note": "12\" or 16\"",
+     "items": [
+      {
+       "id": "pizza--margherita",
+       "name": "Margherita",
+       "description": "San Marzano, fior di latte, basil",
+       "priceText": "16",
+       "price": 16,
+       "options": [
+        {
+         "name": "16\"",
+         "priceText": "22",
+         "price": 22,
+         "ok": true,
+         "from": "model"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "pizza--diavola",
+       "name": "Diavola",
+       "description": "spicy salami, chili honey",
+       "priceText": "19",
+       "price": 19,
+       "options": [
+        {
+         "name": "16\"",
+         "priceText": "26",
+         "price": 26,
+         "ok": true,
+         "from": "model"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "pizza--funghi",
+       "name": "Funghi",
+       "description": "roasted mushrooms, fontina, thyme",
+       "priceText": "18",
+       "price": 18,
+       "options": [
+        {
+         "name": "16\"",
+         "priceText": "25",
+         "price": 25,
+         "ok": true,
+         "from": "model"
+        }
+       ],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "secondi",
+     "name": "SECONDI",
+     "note": "",
+     "items": [
+      {
+       "id": "secondi--chicken-parmigiana",
+       "name": "Chicken Parmigiana",
+       "description": "with rigatoni pomodoro",
+       "priceText": "27",
+       "price": 27,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "secondi--branzino",
+       "name": "Branzino",
+       "description": "whole roasted, salsa verde, potatoes",
+       "priceText": "34",
+       "price": 34,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "secondi--veal-saltimbocca",
+       "name": "Veal Saltimbocca",
+       "description": "prosciutto, sage, white wine butter",
+       "priceText": "32",
+       "price": 32,
+       "options": [],
+       "flags": [
+        {
+         "field": "price",
+         "code": "unsure",
+         "text": "Price is partially obscured by a water drop graphic."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dolci",
+     "name": "DOLCI",
+     "note": "",
+     "items": [
+      {
+       "id": "dolci--tiramisu",
+       "name": "Tiramisu",
+       "description": "mascarpone, espresso, cocoa",
+       "priceText": "10",
+       "price": 10,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "dolci--cannoli",
+       "name": "Cannoli",
+       "description": "two, ricotta & pistachio",
+       "priceText": "9",
+       "price": 9,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "dolci--affogato",
+       "name": "Affogato",
+       "description": "vanilla gelato, hot espresso",
+       "priceText": "8",
+       "price": 8,
+       "options": [],
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  "flags": [
+   {
+    "itemId": "pasta--linguine-alle-vongole",
+    "item": "Linguine alle Vongole",
+    "section": "PASTA",
+    "field": "price",
+    "code": "market",
+    "text": "Market price: set today’s price"
+   },
+   {
+    "itemId": "secondi--veal-saltimbocca",
+    "item": "Veal Saltimbocca",
+    "section": "SECONDI",
+    "field": "price",
+    "code": "unsure",
+    "text": "Price is partially obscured by a water drop graphic."
+   }
+  ],
+  "stats": {
+   "sections": 5,
+   "items": 18,
+   "priced": 17,
+   "options": 9,
+   "flagged": 2
+  },
+  "ms": 3319,
+  "costUsd": 0.00394
+ },
+ "lumbre": {
+  "recorded": "2026-11-30",
+  "menu": {
+   "restaurant": "Taquería La Lumbre",
+   "sections": [
+    {
+     "id": "tacos",
+     "name": "Tacos",
+     "note": "",
+     "items": [
+      {
+       "id": "tacos--al-pastor",
+       "name": "Al Pastor",
+       "description": "pineapple, onion, cilantro",
+       "priceText": "$3.75",
+       "price": 3.75,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "tacos--carne-asada",
+       "name": "Carne Asada",
+       "description": "",
+       "priceText": "$4.25",
+       "price": 4.25,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "tacos--pollo-asado",
+       "name": "Pollo Asado",
+       "description": "",
+       "priceText": "$3.50",
+       "price": 3.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "tacos--carnitas",
+       "name": "Carnitas",
+       "description": "",
+       "priceText": "$3.75",
+       "price": 3.75,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "tacos--hongos",
+       "name": "Hongos",
+       "description": "mushroom, vegan",
+       "priceText": "$3.50",
+       "price": 3.5,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "burritos",
+     "name": "Burritos",
+     "note": "Make it super +2.50 · add avocado +1.75",
+     "items": [
+      {
+       "id": "burritos--burrito-regular",
+       "name": "Burrito Regular",
+       "description": "rice, beans, salsa, your meat",
+       "priceText": "$11.50",
+       "price": 11.5,
+       "options": [
+        {
+         "name": "Make it super",
+         "priceText": "+2.50",
+         "price": 2.5,
+         "ok": true,
+         "from": "section"
+        },
+        {
+         "name": "Add avocado",
+         "priceText": "+1.75",
+         "price": 1.75,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "burritos--burrito-mojado",
+       "name": "Burrito Mojado",
+       "description": "smothered in red sauce & cheese",
+       "priceText": "$14.00",
+       "price": 14,
+       "options": [
+        {
+         "name": "Make it super",
+         "priceText": "+2.50",
+         "price": 2.5,
+         "ok": true,
+         "from": "section"
+        },
+        {
+         "name": "Add avocado",
+         "priceText": "+1.75",
+         "price": 1.75,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "platos",
+     "name": "Platos",
+     "note": "",
+     "items": [
+      {
+       "id": "platos--quesabirria",
+       "name": "Quesabirria",
+       "description": "3 tacos + consomé",
+       "priceText": "$15.95",
+       "price": 15.95,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "platos--enchiladas-verdes",
+       "name": "Enchiladas Verdes",
+       "description": "",
+       "priceText": "$13.50",
+       "price": 13.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "platos--torta-ahogada",
+       "name": "Torta Ahogada",
+       "description": "",
+       "priceText": "$12.75",
+       "price": 12.75,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "bebidas",
+     "name": "Bebidas",
+     "note": "",
+     "items": [
+      {
+       "id": "bebidas--horchata",
+       "name": "Horchata",
+       "description": "",
+       "priceText": "$3.50",
+       "price": 3.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "bebidas--jamaica",
+       "name": "Jamaica",
+       "description": "",
+       "priceText": "$3.50",
+       "price": 3.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "bebidas--mexican-coke",
+       "name": "Mexican Coke",
+       "description": "",
+       "priceText": "$3.25",
+       "price": 3.25,
+       "options": [],
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  "flags": [],
+  "stats": {
+   "sections": 4,
+   "items": 13,
+   "priced": 13,
+   "options": 4,
+   "flagged": 0
+  },
+  "ms": 2331,
+  "costUsd": 0.00264
+ },
+ "ginger": {
+  "recorded": "2026-11-30",
+  "menu": {
+   "restaurant": "Lucky Ginger Noodle House",
+   "sections": [
+    {
+     "id": "small-plates",
+     "name": "Small Plates",
+     "note": "",
+     "items": [
+      {
+       "id": "small-plates--scallion-pancake",
+       "name": "Scallion Pancake",
+       "description": "",
+       "priceText": "7.50",
+       "price": 7.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "small-plates--pork-chive-dumplings",
+       "name": "Pork & Chive Dumplings",
+       "description": "six, pan-fried",
+       "priceText": "9.00",
+       "price": 9,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "small-plates--smashed-cucumber",
+       "name": "Smashed Cucumber",
+       "description": "black vinegar, garlic",
+       "priceText": "6.50",
+       "price": 6.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "small-plates--salt-pepper-tofu",
+       "name": "Salt & Pepper Tofu",
+       "description": "",
+       "priceText": "8.50",
+       "price": 8.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "small-plates--wontons-in-chili-oil",
+       "name": "Wontons in Chili Oil",
+       "description": "eight",
+       "priceText": "10.00",
+       "price": 10,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "from-the-wok",
+     "name": "From the Wok",
+     "note": "",
+     "items": [
+      {
+       "id": "from-the-wok--kung-pao-chicken",
+       "name": "Kung Pao Chicken",
+       "description": "",
+       "priceText": "15.50",
+       "price": 15.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "from-the-wok--mapo-tofu",
+       "name": "Mapo Tofu",
+       "description": "Sichuan pepper, pork",
+       "priceText": "14.00",
+       "price": 14,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "from-the-wok--dry-fried-green-beans",
+       "name": "Dry-Fried Green Beans",
+       "description": "",
+       "priceText": "12.00",
+       "price": 12,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "from-the-wok--black-pepper-beef",
+       "name": "Black Pepper Beef",
+       "description": "",
+       "priceText": "18.50",
+       "price": 18.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "from-the-wok--garlic-pea-shoots",
+       "name": "Garlic Pea Shoots",
+       "description": "seasonal",
+       "priceText": "MP",
+       "price": null,
+       "options": [],
+       "flags": [
+        {
+         "field": "price",
+         "code": "market",
+         "text": "Market price: set today’s price"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "noodle-soups",
+     "name": "Noodle Soups",
+     "note": "",
+     "items": [
+      {
+       "id": "noodle-soups--beef-noodle-soup",
+       "name": "Beef Noodle Soup",
+       "description": "braised shank, bok choy",
+       "priceText": "16.50",
+       "price": 16.5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "noodle-soups--wonton-noodle-soup",
+       "name": "Wonton Noodle Soup",
+       "description": "",
+       "priceText": "14.00",
+       "price": 14,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "noodle-soups--dan-dan-noodles",
+       "name": "Dan Dan Noodles",
+       "description": "mild, medium or hot",
+       "priceText": "13.50",
+       "price": 13.5,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "rice",
+     "name": "Rice",
+     "note": "",
+     "items": [
+      {
+       "id": "rice--yangzhou-fried-rice",
+       "name": "Yangzhou Fried Rice",
+       "description": "add fried egg +1.50",
+       "priceText": "12.50",
+       "price": 12.5,
+       "options": [
+        {
+         "name": "Add fried egg",
+         "priceText": "+1.50",
+         "price": 1.5,
+         "ok": true,
+         "from": "model"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "rice--steamed-jasmine-rice",
+       "name": "Steamed Jasmine Rice",
+       "description": "",
+       "priceText": "2.50",
+       "price": 2.5,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "drinks",
+     "name": "Drinks",
+     "note": "",
+     "items": [
+      {
+       "id": "drinks--hong-kong-milk-tea",
+       "name": "Hong Kong Milk Tea",
+       "description": "",
+       "priceText": "5.00",
+       "price": 5,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "drinks--lychee-soda",
+       "name": "Lychee Soda",
+       "description": "",
+       "priceText": "4.50",
+       "price": 4.5,
+       "options": [],
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  "flags": [
+   {
+    "itemId": "from-the-wok--garlic-pea-shoots",
+    "item": "Garlic Pea Shoots",
+    "section": "From the Wok",
+    "field": "price",
+    "code": "market",
+    "text": "Market price: set today’s price"
+   }
+  ],
+  "stats": {
+   "sections": 5,
+   "items": 17,
+   "priced": 16,
+   "options": 1,
+   "flagged": 1
+  },
+  "ms": 2772,
+  "costUsd": 0.00334
+ },
+ "juniper": {
+  "recorded": "2026-11-30",
+  "menu": {
+   "restaurant": "JUNIPER STREET DINER",
+   "sections": [
+    {
+     "id": "breakfast",
+     "name": "BREAKFAST",
+     "note": "",
+     "items": [
+      {
+       "id": "breakfast--two-eggs-any-style",
+       "name": "Two Eggs Any Style",
+       "description": "with bacon or sausage, toast",
+       "priceText": "$9.99",
+       "price": 9.99,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "breakfast--buttermilk-pancakes",
+       "name": "Buttermilk Pancakes",
+       "description": "add blueberries +1.50",
+       "priceText": "$10.49",
+       "price": 10.49,
+       "options": [
+        {
+         "name": "add blueberries",
+         "priceText": "+1.50",
+         "price": 1.5,
+         "ok": true,
+         "from": "model"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "breakfast--country-benedict",
+       "name": "Country Benedict",
+       "description": "biscuit, sausage gravy",
+       "priceText": "$14.99",
+       "price": 14.99,
+       "options": [],
+       "flags": [
+        {
+         "field": "price",
+         "code": "unsure",
+         "text": "The price has red overlaying or washout making the first digit faint."
+        }
+       ]
+      },
+      {
+       "id": "breakfast--corned-beef-hash",
+       "name": "Corned Beef Hash",
+       "description": "",
+       "priceText": "$13.49",
+       "price": 13.49,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "breakfast--veggie-omelette",
+       "name": "Veggie Omelette",
+       "description": "",
+       "priceText": "$12.99",
+       "price": 12.99,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "sides",
+     "name": "SIDES",
+     "note": "",
+     "items": [
+      {
+       "id": "sides--hash-browns",
+       "name": "Hash Browns",
+       "description": "",
+       "priceText": "$4.49",
+       "price": 4.49,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "sides--fries",
+       "name": "Fries",
+       "description": "",
+       "priceText": "$4.99",
+       "price": 4.99,
+       "options": [],
+       "flags": []
+      },
+      {
+       "id": "sides--onion-rings",
+       "name": "Onion Rings",
+       "description": "",
+       "priceText": "$5.99",
+       "price": 5.99,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "shakes",
+     "name": "SHAKES",
+     "note": "",
+     "items": [
+      {
+       "id": "shakes--milkshake",
+       "name": "Milkshake",
+       "description": "chocolate, vanilla or strawberry",
+       "priceText": "$6.99",
+       "price": 6.99,
+       "options": [],
+       "flags": []
+      }
+     ]
+    },
+    {
+     "id": "burgers",
+     "name": "BURGERS",
+     "note": "Sub a plant-based patty +3",
+     "items": [
+      {
+       "id": "burgers--classic-cheeseburger",
+       "name": "Classic Cheeseburger",
+       "description": "",
+       "priceText": "$13.99",
+       "price": 13.99,
+       "options": [
+        {
+         "name": "Sub a plant-based patty",
+         "priceText": "+3",
+         "price": 3,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "burgers--patty-melt",
+       "name": "Patty Melt",
+       "description": "rye, grilled onion",
+       "priceText": "$14.49",
+       "price": 14.49,
+       "options": [
+        {
+         "name": "Sub a plant-based patty",
+         "priceText": "+3",
+         "price": 3,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      },
+      {
+       "id": "burgers--mushroom-swiss",
+       "name": "Mushroom Swiss",
+       "description": "",
+       "priceText": "$14.99",
+       "price": 14.99,
+       "options": [
+        {
+         "name": "Sub a plant-based patty",
+         "priceText": "+3",
+         "price": 3,
+         "ok": true,
+         "from": "section"
+        }
+       ],
+       "flags": []
+      }
+     ]
+    }
+   ]
+  },
+  "flags": [
+   {
+    "itemId": "breakfast--country-benedict",
+    "item": "Country Benedict",
+    "section": "BREAKFAST",
+    "field": "price",
+    "code": "unsure",
+    "text": "The price has red overlaying or washout making the first digit faint."
+   }
+  ],
+  "stats": {
+   "sections": 4,
+   "items": 12,
+   "priced": 12,
+   "options": 4,
+   "flagged": 1
+  },
+  "ms": 2330,
+  "costUsd": 0.00261
+ }
+}
