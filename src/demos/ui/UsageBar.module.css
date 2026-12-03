@@ -1,0 +1,66 @@
+.bar {
+  position: relative;
+  display: block;
+  height: 10px;
+  border-radius: var(--uiRadiusPill);
+  overflow: hidden;
+}
+
+.budget {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--uiHatch);
+  border-radius: var(--uiRadiusPill);
+}
+
+.used,
+.booked,
+.over {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+
+.used {
+  left: 0;
+  background: rgb(var(--uiRgbAccent));
+  border-radius: var(--uiRadiusPill) 0 0 var(--uiRadiusPill);
+}
+
+.booked {
+  background: rgb(var(--uiRgbAccent) / 0.38);
+}
+
+.over {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgb(var(--uiRgbBad)) 0 4px,
+    rgb(var(--uiRgbBad) / 0.55) 4px 8px
+  );
+  border-radius: 0 var(--uiRadiusPill) var(--uiRadiusPill) 0;
+}
+
+.pace {
+  position: absolute;
+  top: -1px;
+  bottom: -1px;
+  width: 2px;
+  margin-left: -1px;
+  background: rgb(var(--uiRgbInk) / 0.8);
+}
+
+.bar[data-tone='warn'] .used {
+  background: rgb(var(--uiRgbWarn));
+}
+
+.bar[data-tone='warn'] .booked {
+  background: rgb(var(--uiRgbWarn) / 0.4);
+}
+
+.bar[data-tone='ok'] .used {
+  background: rgb(var(--uiRgbOk));
+}
+
+.bar[data-tone='ok'] .booked {
+  background: rgb(var(--uiRgbOk) / 0.4);
+}

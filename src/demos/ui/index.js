@@ -67,6 +67,8 @@ export { RequestLog } from './RequestLog';
 export { FieldMap } from './FieldMap';
 export { SheetGrid } from './SheetGrid';
 export { TraceWaterfall } from './TraceWaterfall';
+export { SourceText } from './SourceText';
+export { UsageBar } from './UsageBar';
 
 /** Class that defines the --ui* tokens; DemoLayout applies it to every demo. */
 export const tokens = tokenStyles.tokens;

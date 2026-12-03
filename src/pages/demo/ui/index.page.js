@@ -72,6 +72,7 @@ import {
 import { ApprovalCard, AuditTrail, ChatThread, DocumentScan, McpCallLog, RequestLog, ScheduleStrip, SheetGrid } from 'demos/ui';
 import { CheckList, FieldMap, ToolCall, ToolCallList } from 'demos/ui';
 import { TraceWaterfall } from 'demos/ui';
+import { SourceText, UsageBar } from 'demos/ui';
 import Head from 'next/head';
 import { useState } from 'react';
 import {
@@ -1458,11 +1459,43 @@ export default function UiGallery() {
           <Specimen name="TraceWaterfall" note="agent run, memory, two model steps, a failed and a good tool call" wide>
             <TraceWaterfall spans={TRACE_SPANS} open={['t1']} label="Sample agent trace" />
           </Specimen>
+          <Specimen name="SourceText" note="numbered letter lines, a cited line active, a flagged line in warn" wide>
+            <SourceText
+              title="Sample letter"
+              meta="12 lines"
+              text={SOURCE_SAMPLE}
+              marks={{ 4: 'accent', 12: 'warn' }}
+              active={4}
+              label="Sample authorization letter"
+            />
+          </Specimen>
+          <Specimen name="UsageBar" note="on pace; under-used (warn); booked past the budget">
+            <div style={{ display: 'grid', gap: 14 }}>
+              <UsageBar used={620} booked={1400} budget={2080} pace={0.3} label="620 used, 1400 booked of 2080" />
+              <UsageBar used={44} booked={12} budget={104} pace={0.85} tone="warn" label="44 used, 12 booked of 104" />
+              <UsageBar used={666} booked={1512} budget={2080} pace={0.3} label="Booked past the budget" />
+            </div>
+          </Specimen>
         </Group>
       </div>
     </DemoLayout>
   );
 }
+
+// --- SourceText sample (from the Finni demo) ------------------------------------------------
+
+const SOURCE_SAMPLE = `SAMPLE HEALTH PLAN
+Notice of authorization
+
+Member: Jordan Sample          Member ID: SMP-0000-1234
+Authorization #: UM00-0000001
+Approved period: 01/04/2027 - 07/03/2027
+
+CPT     Approved   Limit
+97153   2,080      80 units/week
+97156   104        —
+
+This authorization expires 07/04/2027.`;
 
 // --- TraceWaterfall sample (from the Mastra demo) ------------------------------------------
 

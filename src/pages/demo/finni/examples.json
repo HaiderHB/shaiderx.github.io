@@ -1,0 +1,892 @@
+{
+ "ellis": {
+  "recorded": "2026-12-03",
+  "items": [
+   {
+    "item": {
+     "kind": "field",
+     "key": "client_name",
+     "value": "ELLIS, JORDAN",
+     "line": 8,
+     "quote": "ELLIS, JORDAN",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 1321
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "member_id",
+     "value": "BCH-7742-09153",
+     "line": 10,
+     "quote": "BCH-7742-09153",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 1782
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "payer",
+     "value": "BLUECREST HEALTH PLAN",
+     "line": 1,
+     "quote": "BLUECREST HEALTH PLAN",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 2159
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "auth_number",
+     "value": "UM26-0418833",
+     "line": 13,
+     "quote": "UM26-0418833",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 2580
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "start_date",
+     "value": "2026-10-06",
+     "line": 15,
+     "quote": "10/06/2026",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 3031
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "end_date",
+     "value": "2027-04-05",
+     "line": 15,
+     "quote": "04/05/2027",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 3489
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97153",
+     "status": "approved",
+     "amount": 2080,
+     "amount_unit": "units",
+     "line": 18,
+     "quote": "2,080",
+     "weekly_limit": 80,
+     "weekly_limit_unit": "units",
+     "weekly_line": 18,
+     "weekly_quote": "80 units/week",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 4236
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97155",
+     "status": "approved",
+     "amount": 208,
+     "amount_unit": "units",
+     "line": 19,
+     "quote": "208",
+     "weekly_limit": 8,
+     "weekly_limit_unit": "units",
+     "weekly_line": 19,
+     "weekly_quote": "8 units/week",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 5034
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97156",
+     "status": "approved",
+     "amount": 104,
+     "amount_unit": "units",
+     "line": 20,
+     "quote": "104",
+     "weekly_limit": null,
+     "weekly_limit_unit": "units",
+     "weekly_line": 20,
+     "weekly_quote": "—",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 5733
+   }
+  ],
+  "firstMs": 905,
+  "record": {
+   "clientName": "Jordan Ellis",
+   "memberId": "BCH-7742-09153",
+   "payer": "Bluecrest Health Plan",
+   "authNumber": "UM26-0418833",
+   "startDate": "2026-10-06",
+   "endDate": "2027-04-05",
+   "units": {
+    "97153": 2080,
+    "97155": 208,
+    "97156": 104
+   },
+   "weekly": {
+    "97153": 80,
+    "97155": 8
+   }
+  },
+  "fields": [
+   {
+    "key": "client_name",
+    "label": "Client",
+    "value": "Jordan Ellis",
+    "line": 8,
+    "quote": "ELLIS, JORDAN",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "member_id",
+    "label": "Member ID",
+    "value": "BCH-7742-09153",
+    "line": 10,
+    "quote": "BCH-7742-09153",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "payer",
+    "label": "Payer",
+    "value": "Bluecrest Health Plan",
+    "line": 1,
+    "quote": "BLUECREST HEALTH PLAN",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "auth_number",
+    "label": "Auth number",
+    "value": "UM26-0418833",
+    "line": 13,
+    "quote": "UM26-0418833",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "start_date",
+    "label": "Start date",
+    "value": "2026-10-06",
+    "line": 15,
+    "quote": "10/06/2026",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "end_date",
+    "label": "End date",
+    "value": "2027-04-05",
+    "line": 15,
+    "quote": "04/05/2027",
+    "sure": true,
+    "note": "",
+    "flags": [
+     {
+      "code": "conflict",
+      "text": "The letter gives 2 different dates here: 04/05/2027 (line 15), 04/06/2027 (line 25)"
+     }
+    ],
+    "alternatives": [
+     {
+      "value": "2027-04-05",
+      "line": 15
+     },
+     {
+      "value": "2027-04-06",
+      "line": 25
+     }
+    ]
+   }
+  ],
+  "services": [
+   {
+    "cpt": "97153",
+    "label": "Direct therapy",
+    "status": "approved",
+    "amount": 2080,
+    "amountUnit": "units",
+    "units": 2080,
+    "converted": null,
+    "weekly": 80,
+    "weeklyNote": null,
+    "line": 18,
+    "quote": "2,080",
+    "flags": []
+   },
+   {
+    "cpt": "97155",
+    "label": "Protocol modification",
+    "status": "approved",
+    "amount": 208,
+    "amountUnit": "units",
+    "units": 208,
+    "converted": null,
+    "weekly": 8,
+    "weeklyNote": null,
+    "line": 19,
+    "quote": "208",
+    "flags": []
+   },
+   {
+    "cpt": "97156",
+    "label": "Parent training",
+    "status": "approved",
+    "amount": 104,
+    "amountUnit": "units",
+    "units": 104,
+    "converted": null,
+    "weekly": null,
+    "weeklyNote": null,
+    "line": 20,
+    "quote": "104",
+    "flags": []
+   }
+  ],
+  "flags": [
+   {
+    "code": "conflict",
+    "text": "The letter gives 2 different dates here: 04/05/2027 (line 15), 04/06/2027 (line 25)",
+    "field": "end_date",
+    "label": "End date"
+   }
+  ],
+  "stats": {
+   "fields": 9,
+   "flagged": 1,
+   "services": 3
+  },
+  "ms": 5840,
+  "costUsd": 0.00045
+ },
+ "navarro": {
+  "recorded": "2026-12-03",
+  "items": [
+   {
+    "item": {
+     "kind": "field",
+     "key": "client_name",
+     "value": "Riley Navarro",
+     "line": 11,
+     "quote": "Riley Navarro",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 1434
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "member_id",
+     "value": "512209441",
+     "line": 12,
+     "quote": "512209441",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 1435
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "payer",
+     "value": "Lone Star Community Care",
+     "line": 1,
+     "quote": "LONE STAR COMMUNITY CARE",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 1768
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "auth_number",
+     "value": "LSC-PA-2026-118204",
+     "line": 14,
+     "quote": "LSC-PA-2026-118204",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 1951
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "start_date",
+     "value": "2026-09-15",
+     "line": 21,
+     "quote": "09/15/2026",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 2146
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "end_date",
+     "value": "2027-03-14",
+     "line": 21,
+     "quote": "03/14/2027",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 2451
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97153",
+     "status": "approved",
+     "amount": 520,
+     "amount_unit": "hours",
+     "line": 24,
+     "quote": "520 hours",
+     "weekly_limit": 20,
+     "weekly_limit_unit": "hours",
+     "weekly_line": 24,
+     "weekly_quote": "20 hours per week",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 2701
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97155",
+     "status": "pending",
+     "amount": null,
+     "amount_unit": "units",
+     "line": 25,
+     "quote": "PENDING medical director review",
+     "weekly_limit": null,
+     "weekly_limit_unit": "units",
+     "weekly_line": null,
+     "weekly_quote": "",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 3054
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97156",
+     "status": "approved",
+     "amount": 26,
+     "amount_unit": "hours",
+     "line": 27,
+     "quote": "26 hours",
+     "weekly_limit": 1,
+     "weekly_limit_unit": "hours",
+     "weekly_line": 27,
+     "weekly_quote": "1 hour per week",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 3238
+   }
+  ],
+  "firstMs": 1405,
+  "record": {
+   "clientName": "Riley Navarro",
+   "memberId": "512209441",
+   "payer": "Lone Star Community Care",
+   "authNumber": "LSC-PA-2026-118204",
+   "startDate": "2026-09-15",
+   "endDate": "2027-03-14",
+   "units": {
+    "97153": 2080,
+    "97155": 0,
+    "97156": 104
+   },
+   "weekly": {
+    "97153": 80,
+    "97156": 4
+   }
+  },
+  "fields": [
+   {
+    "key": "client_name",
+    "label": "Client",
+    "value": "Riley Navarro",
+    "line": 11,
+    "quote": "Riley Navarro",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "member_id",
+    "label": "Member ID",
+    "value": "512209441",
+    "line": 12,
+    "quote": "512209441",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "payer",
+    "label": "Payer",
+    "value": "Lone Star Community Care",
+    "line": 1,
+    "quote": "LONE STAR COMMUNITY CARE",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "auth_number",
+    "label": "Auth number",
+    "value": "LSC-PA-2026-118204",
+    "line": 14,
+    "quote": "LSC-PA-2026-118204",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "start_date",
+    "label": "Start date",
+    "value": "2026-09-15",
+    "line": 21,
+    "quote": "09/15/2026",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "end_date",
+    "label": "End date",
+    "value": "2027-03-14",
+    "line": 21,
+    "quote": "03/14/2027",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   }
+  ],
+  "services": [
+   {
+    "cpt": "97153",
+    "label": "Direct therapy",
+    "status": "approved",
+    "amount": 520,
+    "amountUnit": "hours",
+    "units": 2080,
+    "converted": "520 h × 4 = 2080 units",
+    "weekly": 80,
+    "weeklyNote": "20 h/week × 4",
+    "line": 24,
+    "quote": "520 hours",
+    "flags": []
+   },
+   {
+    "cpt": "97155",
+    "label": "Protocol modification",
+    "status": "pending",
+    "amount": null,
+    "amountUnit": "units",
+    "units": 0,
+    "converted": null,
+    "weekly": null,
+    "weeklyNote": null,
+    "line": 25,
+    "quote": "PENDING medical director review",
+    "flags": [
+     {
+      "code": "status",
+      "text": "Not approved (pending): counts as 0 units until a person confirms"
+     }
+    ]
+   },
+   {
+    "cpt": "97156",
+    "label": "Parent training",
+    "status": "approved",
+    "amount": 26,
+    "amountUnit": "hours",
+    "units": 104,
+    "converted": "26 h × 4 = 104 units",
+    "weekly": 4,
+    "weeklyNote": "1 h/week × 4",
+    "line": 27,
+    "quote": "26 hours",
+    "flags": []
+   }
+  ],
+  "flags": [
+   {
+    "code": "status",
+    "text": "Not approved (pending): counts as 0 units until a person confirms",
+    "field": "cpt_97155",
+    "label": "97155 Protocol modification"
+   }
+  ],
+  "stats": {
+   "fields": 9,
+   "flagged": 1,
+   "services": 3
+  },
+  "ms": 3378,
+  "costUsd": 0.00038
+ },
+ "whitaker": {
+  "recorded": "2026-12-03",
+  "items": [
+   {
+    "item": {
+     "kind": "field",
+     "key": "client_name",
+     "value": "SAM WHITAKER",
+     "line": 6,
+     "quote": "SAM WHITAKER",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 1044
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "member_id",
+     "value": "ASF 4410 2287 03",
+     "line": 7,
+     "quote": "ASF 4410 2287 03",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 1343
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "payer",
+     "value": "ARMED SERVICES FAMILY HEALTH PLAN · EAST REGION",
+     "line": 1,
+     "quote": "ARMED SERVICES FAMILY HEALTH PLAN · EAST REGION",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 2010
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "auth_number",
+     "value": "E26-ACP-0091772",
+     "line": 11,
+     "quote": "E26-ACP-0091772",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 2381
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "start_date",
+     "value": "2026-11-01",
+     "line": 12,
+     "quote": "beginning 11/01/2026",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 2771
+   },
+   {
+    "item": {
+     "kind": "field",
+     "key": "end_date",
+     "value": null,
+     "line": 12,
+     "quote": "six (6) months beginning 11/01/2026",
+     "sure": false,
+     "note": "end date not printed, only duration"
+    },
+    "ms": 3259
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97151",
+     "status": "approved",
+     "amount": 32,
+     "amount_unit": "units",
+     "line": 15,
+     "quote": "32 units",
+     "weekly_limit": null,
+     "weekly_limit_unit": "units",
+     "weekly_line": null,
+     "weekly_quote": "",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 3776
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97153",
+     "status": "approved",
+     "amount": 1560,
+     "amount_unit": "units",
+     "line": 16,
+     "quote": "1,560 units",
+     "weekly_limit": 60,
+     "weekly_limit_unit": "units",
+     "weekly_line": 20,
+     "weekly_quote": "60 units in any calendar week",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 4323
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97155",
+     "status": "approved",
+     "amount": 156,
+     "amount_unit": "units",
+     "line": 17,
+     "quote": "156 units",
+     "weekly_limit": null,
+     "weekly_limit_unit": "units",
+     "weekly_line": null,
+     "weekly_quote": "",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 4689
+   },
+   {
+    "item": {
+     "kind": "service",
+     "cpt": "97156",
+     "status": "approved",
+     "amount": 48,
+     "amount_unit": "units",
+     "line": 18,
+     "quote": "48 units",
+     "weekly_limit": null,
+     "weekly_limit_unit": "units",
+     "weekly_line": null,
+     "weekly_quote": "",
+     "sure": true,
+     "note": ""
+    },
+    "ms": 5093
+   }
+  ],
+  "firstMs": 779,
+  "record": {
+   "clientName": "Sam Whitaker",
+   "memberId": "ASF 4410 2287 03",
+   "payer": "Armed Services Family Health Plan · East Region",
+   "authNumber": "E26-ACP-0091772",
+   "startDate": "2026-11-01",
+   "endDate": null,
+   "units": {
+    "97151": 32,
+    "97153": 1560,
+    "97155": 156,
+    "97156": 48
+   },
+   "weekly": {
+    "97153": 60
+   }
+  },
+  "fields": [
+   {
+    "key": "client_name",
+    "label": "Client",
+    "value": "Sam Whitaker",
+    "line": 6,
+    "quote": "SAM WHITAKER",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "member_id",
+    "label": "Member ID",
+    "value": "ASF 4410 2287 03",
+    "line": 7,
+    "quote": "ASF 4410 2287 03",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "payer",
+    "label": "Payer",
+    "value": "Armed Services Family Health Plan · East Region",
+    "line": 1,
+    "quote": "ARMED SERVICES FAMILY HEALTH PLAN · EAST REGION",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "auth_number",
+    "label": "Auth number",
+    "value": "E26-ACP-0091772",
+    "line": 11,
+    "quote": "E26-ACP-0091772",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "start_date",
+    "label": "Start date",
+    "value": "2026-11-01",
+    "line": 12,
+    "quote": "beginning 11/01/2026",
+    "sure": true,
+    "note": "",
+    "flags": [],
+    "alternatives": []
+   },
+   {
+    "key": "end_date",
+    "label": "End date",
+    "value": null,
+    "line": 12,
+    "quote": "six (6) months beginning 11/01/2026",
+    "sure": false,
+    "note": "end date not printed, only duration",
+    "flags": [
+     {
+      "code": "missing",
+      "text": "Not printed in the letter. Line 12 says six months from the start: that would end 04/30/2027"
+     }
+    ],
+    "alternatives": [
+     {
+      "value": "2027-04-30",
+      "line": 12,
+      "computed": true
+     }
+    ]
+   }
+  ],
+  "services": [
+   {
+    "cpt": "97151",
+    "label": "Assessment",
+    "status": "approved",
+    "amount": 32,
+    "amountUnit": "units",
+    "units": 32,
+    "converted": null,
+    "weekly": null,
+    "weeklyNote": null,
+    "line": 15,
+    "quote": "32 units",
+    "flags": []
+   },
+   {
+    "cpt": "97153",
+    "label": "Direct therapy",
+    "status": "approved",
+    "amount": 1560,
+    "amountUnit": "units",
+    "units": 1560,
+    "converted": null,
+    "weekly": 60,
+    "weeklyNote": null,
+    "line": 16,
+    "quote": "1,560 units",
+    "flags": []
+   },
+   {
+    "cpt": "97155",
+    "label": "Protocol modification",
+    "status": "approved",
+    "amount": 156,
+    "amountUnit": "units",
+    "units": 156,
+    "converted": null,
+    "weekly": null,
+    "weeklyNote": null,
+    "line": 17,
+    "quote": "156 units",
+    "flags": []
+   },
+   {
+    "cpt": "97156",
+    "label": "Parent training",
+    "status": "approved",
+    "amount": 48,
+    "amountUnit": "units",
+    "units": 48,
+    "converted": null,
+    "weekly": null,
+    "weeklyNote": null,
+    "line": 18,
+    "quote": "48 units",
+    "flags": []
+   }
+  ],
+  "flags": [
+   {
+    "code": "missing",
+    "text": "Not printed in the letter. Line 12 says six months from the start: that would end 04/30/2027",
+    "field": "end_date",
+    "label": "End date"
+   }
+  ],
+  "stats": {
+   "fields": 10,
+   "flagged": 1,
+   "services": 4
+  },
+  "ms": 5201,
+  "costUsd": 0.000387
+ }
+}

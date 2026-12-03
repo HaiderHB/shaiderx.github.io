@@ -1,0 +1,195 @@
+{
+ "recorded": "2026-12-03",
+ "runs": {
+  "patterson": {
+   "authId": "patterson",
+   "facts": {
+    "start": "2026-12-19",
+    "end": "2027-06-18",
+    "weeks": 26,
+    "lines": [
+     {
+      "cpt": "97153",
+      "label": "Direct therapy",
+      "approved": 2080,
+      "used": 1792,
+      "projected": 1984,
+      "pct": 95,
+      "perWeek": 75.1,
+      "weekly": 76,
+      "requested": 1976,
+      "change": -104
+     },
+     {
+      "cpt": "97155",
+      "label": "Protocol modification",
+      "approved": 208,
+      "used": 192,
+      "projected": 208,
+      "pct": 100,
+      "perWeek": 8,
+      "weekly": 8,
+      "requested": 208,
+      "change": 0
+     },
+     {
+      "cpt": "97156",
+      "label": "Parent training",
+      "approved": 104,
+      "used": 84,
+      "projected": 96,
+      "pct": 92,
+      "perWeek": 3.5,
+      "weekly": 4,
+      "requested": 104,
+      "change": 0
+     }
+    ],
+    "facts": [
+     "Client: Noah Patterson",
+     "Payer: Bluecrest Health Plan",
+     "Current authorization: UM26-0391120, Jun 19, 2026 to Dec 18, 2026 (ends in 15 days)",
+     "Requested period: Dec 19, 2026 to Jun 18, 2027 (26 weeks)",
+     "97153 Direct therapy: approved 2080 units; delivered 1792 units so far; 1984 units (95%) by the end date; averaging 75.1 units a week; requesting 76 units a week (19 hours), 1976 units for the period",
+     "97155 Protocol modification: approved 208 units; delivered 192 units so far; 208 units (100%) by the end date; averaging 8 units a week; requesting 8 units a week (2 hours), 208 units for the period",
+     "97156 Parent training: approved 104 units; delivered 84 units so far; 96 units (92%) by the end date; averaging 3.5 units a week; requesting 4 units a week (1 hours), 104 units for the period"
+    ],
+    "daysLeft": 15
+   },
+   "paragraphs": [
+    "This re-authorization request is for client Noah Patterson under Bluecrest Health Plan. The current authorization UM26-0391120 runs from Jun 19, 2026 to Dec 18, 2026. The requested period is Dec 19, 2026 to Jun 18, 2027 (26 weeks), seeking 97153 for 1976 units (76 units/week), 97155 for 208 units (8 units/week), and 97156 for 104 units (4 units/week).",
+    "Utilization in the current period shows 97153 with 1792 units delivered so far, projected to reach 1984 units (95%) by the end date, averaging 75.1 units weekly. Code 97155 has 192 units delivered, projected to reach 208 units (100%), averaging 8 units weekly. Code 97156 has 84 units delivered, projected to reach 96 units (92%), averaging 3.5 units weekly.",
+    "Clinical justification for continued services includes: [Clinician: progress on treatment goals], [Clinician: updated assessment scores], [Clinician: parent training progress]. These details will be provided by the treating clinician to support medical necessity."
+   ],
+   "checks": [
+    {
+     "id": "numbers",
+     "label": "Every number comes from the tracker",
+     "status": "pass",
+     "detail": "35 numbers, all from the fact list"
+    },
+    {
+     "id": "placeholders",
+     "label": "Clinical parts left for the clinician",
+     "status": "pass",
+     "detail": "3 marked placeholders"
+    },
+    {
+     "id": "ids",
+     "label": "Names the client and the authorization",
+     "status": "pass",
+     "detail": "Noah Patterson, UM26-0391120"
+    },
+    {
+     "id": "length",
+     "label": "Short enough to read in a minute",
+     "status": "pass",
+     "detail": "149 words"
+    }
+   ],
+   "ok": true,
+   "rounds": 1,
+   "usage": {
+    "input": 462,
+    "output": 264
+   },
+   "ms": 11328,
+   "costUsd": 0.00023034000000000002
+  },
+  "delgado": {
+   "authId": "delgado",
+   "facts": {
+    "start": "2027-01-01",
+    "end": "2027-06-30",
+    "weeks": 26,
+    "lines": [
+     {
+      "cpt": "97153",
+      "label": "Direct therapy",
+      "approved": 2600,
+      "used": 2000,
+      "projected": 2400,
+      "pct": 92,
+      "perWeek": 90.3,
+      "weekly": 92,
+      "requested": 2392,
+      "change": -208
+     },
+     {
+      "cpt": "97155",
+      "label": "Protocol modification",
+      "approved": 260,
+      "used": 160,
+      "projected": 192,
+      "pct": 74,
+      "perWeek": 7.2,
+      "weekly": 8,
+      "requested": 208,
+      "change": -52
+     },
+     {
+      "cpt": "97156",
+      "label": "Parent training",
+      "approved": 104,
+      "used": 44,
+      "projected": 56,
+      "pct": 54,
+      "perWeek": 2,
+      "weekly": 4,
+      "requested": 104,
+      "change": 0
+     }
+    ],
+    "facts": [
+     "Client: Mia Delgado",
+     "Payer: Lone Star Community Care",
+     "Current authorization: LSC-PA-2026-109877, Jul 1, 2026 to Dec 31, 2026 (ends in 28 days)",
+     "Requested period: Jan 1, 2027 to Jun 30, 2027 (26 weeks)",
+     "97153 Direct therapy: approved 2600 units; delivered 2000 units so far; 2400 units (92%) by the end date; averaging 90.3 units a week; requesting 92 units a week (23 hours), 2392 units for the period",
+     "97155 Protocol modification: approved 260 units; delivered 160 units so far; 192 units (74%) by the end date; averaging 7.2 units a week; requesting 8 units a week (2 hours), 208 units for the period",
+     "97156 Parent training: approved 104 units; delivered 44 units so far; 56 units (54%) by the end date; averaging 2 units a week; requesting 4 units a week (1 hours), 104 units for the period"
+    ],
+    "daysLeft": 28
+   },
+   "paragraphs": [
+    "Mia Delgado's re-authorization request seeks services from Jan 1, 2027 to Jun 30, 2027 under a new authorization, following current authorization LSC-PA-2026-109877. The request is for 97153 (92 units/week, 2392 total), 97155 (8 units/week, 208 total), and 97156 (4 units/week, 104 total).",
+    "Utilization in the current period (Jul 1, 2026 to Dec 31, 2026) shows 97153: 2000 units delivered, 2400 projected; 97155: 160 units delivered, 192 projected; 97156: 44 units delivered, 56 projected. Weekly averages are 90.3, 7.2, and 2 units, respectively.",
+    "Clinical justification for the requested hours includes: [Clinician: progress on treatment goals], [Clinician: updated assessment scores], [Clinician: parent training progress]."
+   ],
+   "checks": [
+    {
+     "id": "numbers",
+     "label": "Every number comes from the tracker",
+     "status": "pass",
+     "detail": "31 numbers, all from the fact list"
+    },
+    {
+     "id": "placeholders",
+     "label": "Clinical parts left for the clinician",
+     "status": "pass",
+     "detail": "3 marked placeholders"
+    },
+    {
+     "id": "ids",
+     "label": "Names the client and the authorization",
+     "status": "pass",
+     "detail": "Mia Delgado, LSC-PA-2026-109877"
+    },
+    {
+     "id": "length",
+     "label": "Short enough to read in a minute",
+     "status": "pass",
+     "detail": "102 words"
+    }
+   ],
+   "ok": true,
+   "rounds": 1,
+   "usage": {
+    "input": 466,
+    "output": 225
+   },
+   "ms": 5848,
+   "costUsd": 0.00021582
+  }
+ }
+}

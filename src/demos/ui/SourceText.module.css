@@ -1,0 +1,128 @@
+.doc {
+  --uiSourceHeight: 520px;
+
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--uiLine);
+  border-radius: var(--uiRadiusXL);
+  background: rgb(var(--uiRgbSurface));
+  box-shadow: var(--uiShadowCard);
+  overflow: hidden;
+  min-width: 0;
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--uiGapL);
+  padding: var(--uiGapL) var(--spaceM);
+  border-bottom: 1px solid var(--uiLine);
+  font-size: var(--uiFontCaption);
+  color: var(--uiMuted);
+}
+
+.title {
+  font-weight: 600;
+  color: rgb(var(--uiRgbInk));
+}
+
+.meta {
+  font-family: var(--uiMono);
+  font-size: var(--uiFontMicro);
+}
+
+.scroll {
+  position: relative;
+  max-height: var(--uiSourceHeight);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: var(--uiGapL) 0;
+}
+
+.lines {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--uiMono);
+  font-size: var(--uiFontCaption);
+  line-height: 1.55;
+}
+
+.line {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: var(--uiGapL);
+  padding: 0 var(--spaceM) 0 0;
+  border-left: 3px solid transparent;
+  transition: background 0.25s var(--uiEase), opacity 0.25s var(--uiEase);
+}
+
+.num {
+  text-align: right;
+  color: var(--uiFaint);
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+}
+
+.text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: rgb(var(--uiRgbInk) / 0.86);
+}
+
+.line[data-unread] {
+  opacity: 0.38;
+}
+
+.line[data-mark='accent'] {
+  background: rgb(var(--uiRgbAccent) / 0.1);
+  border-left-color: rgb(var(--uiRgbAccent) / 0.6);
+}
+
+.line[data-mark='ok'] {
+  background: rgb(var(--uiRgbOk) / 0.08);
+  border-left-color: rgb(var(--uiRgbOk) / 0.55);
+}
+
+.line[data-mark='warn'] {
+  background: rgb(var(--uiRgbWarn) / 0.14);
+  border-left-color: rgb(var(--uiRgbWarn));
+}
+
+.line[data-mark='bad'] {
+  background: rgb(var(--uiRgbBad) / 0.12);
+  border-left-color: rgb(var(--uiRgbBad));
+}
+
+.line[data-active] {
+  background: rgb(var(--uiRgbAccent) / 0.2);
+  border-left-color: rgb(var(--uiRgbAccent));
+}
+
+.line[data-active] .num {
+  color: rgb(var(--uiRgbAccent));
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .doc {
+    --uiSourceHeight: 360px;
+  }
+
+  .lines {
+    font-size: var(--uiFontMicro);
+  }
+
+  .line {
+    grid-template-columns: 26px minmax(0, 1fr);
+    gap: var(--uiGapM);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .line {
+    transition: none;
+  }
+}

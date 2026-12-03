@@ -1,0 +1,455 @@
+{
+ "summary": {
+  "recorded": "2026-12-03",
+  "letters": 15,
+  "passed": 15,
+  "fields": 150,
+  "correct": 148,
+  "wrong": 2,
+  "caught": 2,
+  "silent": 0,
+  "falseFlags": 4,
+  "medianMs": 6802,
+  "medianFirstMs": 1204,
+  "p90Ms": 23120,
+  "medianCostUsd": 0.000378,
+  "totalCostUsd": 0.0056
+ },
+ "cases": [
+  {
+   "id": "ellis",
+   "client": "Jordan Ellis",
+   "payer": "Bluecrest Health Plan",
+   "payerKind": "Commercial plan",
+   "hard": "Two different end dates in one letter",
+   "sample": true,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 1,
+   "flagged": 1,
+   "pass": true,
+   "ms": 10685,
+   "firstMs": 9064,
+   "costUsd": 0.000447,
+   "tokens": {
+    "input": 871,
+    "output": 529
+   },
+   "misses": [],
+   "flags": [
+    {
+     "field": "end_date",
+     "label": "End date",
+     "code": "conflict",
+     "text": "The letter gives 2 different dates here: 04/05/2027 (line 15), 04/06/2027 (line 25)"
+    }
+   ]
+  },
+  {
+   "id": "navarro",
+   "client": "Riley Navarro",
+   "payer": "Lone Star Community Care",
+   "payerKind": "Medicaid MCO",
+   "hard": "Hours, not units; requested vs approved; one code pending",
+   "sample": true,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 1,
+   "flagged": 1,
+   "pass": true,
+   "ms": 6735,
+   "firstMs": 4393,
+   "costUsd": 0.000384,
+   "tokens": {
+    "input": 901,
+    "output": 351
+   },
+   "misses": [],
+   "flags": [
+    {
+     "field": "cpt_97155",
+     "label": "97155 Protocol modification",
+     "code": "status",
+     "text": "Not approved (pending): counts as 0 units until a person confirms"
+    }
+   ]
+  },
+  {
+   "id": "whitaker",
+   "client": "Sam Whitaker",
+   "payer": "Armed Services Family Health Plan",
+   "payerKind": "Military health plan",
+   "hard": "End date never printed; two ID numbers",
+   "sample": true,
+   "fields": 11,
+   "correct": 11,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 1,
+   "flagged": 1,
+   "pass": true,
+   "ms": 21664,
+   "firstMs": 12005,
+   "costUsd": 0.000389,
+   "tokens": {
+    "input": 796,
+    "output": 435
+   },
+   "misses": [],
+   "flags": [
+    {
+     "field": "end_date",
+     "label": "End date",
+     "code": "computed",
+     "text": "Not printed in the letter: worked out, not read"
+    }
+   ]
+  },
+  {
+   "id": "chen",
+   "client": "Avery Chen",
+   "payer": "Meridian Mutual",
+   "payerKind": "Commercial portal printout",
+   "hard": "Portal printout, ISO dates, dotted labels",
+   "sample": false,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 3761,
+   "firstMs": 1435,
+   "costUsd": 0.000334,
+   "tokens": {
+    "input": 749,
+    "output": 330
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "patel",
+   "client": "Nina Patel",
+   "payer": "Gulf Coast Kids Health Plan",
+   "payerKind": "Medicaid MCO, amended",
+   "hard": "Amended letter: old and new end dates",
+   "sample": false,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 81889,
+   "firstMs": 1307,
+   "costUsd": 0.00034,
+   "tokens": {
+    "input": 744,
+    "output": 348
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "ortiz",
+   "client": "Mateo Ortiz",
+   "payer": "Lone Star Community Care",
+   "payerKind": "Medicaid MCO",
+   "hard": "Fax copy: a letter O inside the Medicaid ID",
+   "sample": false,
+   "fields": 10,
+   "correct": 9,
+   "wrong": 1,
+   "caught": 1,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 1,
+   "pass": true,
+   "ms": 22520,
+   "firstMs": 2097,
+   "costUsd": 0.000378,
+   "tokens": {
+    "input": 870,
+    "output": 357
+   },
+   "misses": [
+    {
+     "field": "member_id",
+     "label": "Member ID",
+     "value": "5O8817342",
+     "expected": "508817342",
+     "ok": false,
+     "flagged": true
+    }
+   ],
+   "flags": [
+    {
+     "field": "member_id",
+     "label": "Member ID",
+     "code": "ocr",
+     "text": "A letter O or I sits among digits: check it against the card or the payer portal"
+    }
+   ]
+  },
+  {
+   "id": "kim",
+   "client": "Hana Kim",
+   "payer": "Bluecrest Health Plan",
+   "payerKind": "Commercial plan",
+   "hard": "Assessment-only authorization, 30 days",
+   "sample": false,
+   "fields": 8,
+   "correct": 8,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 6802,
+   "firstMs": 1116,
+   "costUsd": 0.000317,
+   "tokens": {
+    "input": 813,
+    "output": 244
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "brooks",
+   "client": "Eli Brooks",
+   "payer": "Armed Services Family Health Plan",
+   "payerKind": "Military health plan",
+   "hard": "Sponsor ID next to the beneficiary ID",
+   "sample": false,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 5364,
+   "firstMs": 944,
+   "costUsd": 0.000351,
+   "tokens": {
+    "input": 765,
+    "output": 361
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "nguyen",
+   "client": "Linh Nguyen",
+   "payer": "Meridian Mutual",
+   "payerKind": "Commercial portal printout",
+   "hard": "One service line denied",
+   "sample": false,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 1,
+   "flagged": 1,
+   "pass": true,
+   "ms": 4275,
+   "firstMs": 1204,
+   "costUsd": 0.000336,
+   "tokens": {
+    "input": 754,
+    "output": 331
+   },
+   "misses": [],
+   "flags": [
+    {
+     "field": "cpt_97155",
+     "label": "97155 Protocol modification",
+     "code": "status",
+     "text": "Not approved (denied): counts as 0 units until a person confirms"
+    }
+   ]
+  },
+  {
+   "id": "hughes",
+   "client": "Owen Hughes",
+   "payer": "Lone Star Community Care",
+   "payerKind": "Medicaid MCO",
+   "hard": "Weekly cap in hours, total in units",
+   "sample": false,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 5368,
+   "firstMs": 727,
+   "costUsd": 0.000371,
+   "tokens": {
+    "input": 842,
+    "output": 359
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "reyes",
+   "client": "Sofia Reyes",
+   "payer": "Gulf Coast Kids Health Plan",
+   "payerKind": "Medicaid MCO, amended",
+   "hard": "Birth date and start date share a day",
+   "sample": false,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 13786,
+   "firstMs": 764,
+   "costUsd": 0.000398,
+   "tokens": {
+    "input": 682,
+    "output": 535
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "adams",
+   "client": "Theo Adams",
+   "payer": "Bluecrest Health Plan",
+   "payerKind": "Commercial plan",
+   "hard": "Requested and approved columns side by side",
+   "sample": false,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 23120,
+   "firstMs": 2866,
+   "costUsd": 0.000384,
+   "tokens": {
+    "input": 913,
+    "output": 343
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "morgan",
+   "client": "Ruby Morgan",
+   "payer": "Armed Services Family Health Plan",
+   "payerKind": "Military health plan",
+   "hard": "Assessment plus treatment, weekly cap in a note",
+   "sample": false,
+   "fields": 11,
+   "correct": 11,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 4512,
+   "firstMs": 919,
+   "costUsd": 0.000383,
+   "tokens": {
+    "input": 803,
+    "output": 415
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "lee",
+   "client": "Jasper Lee",
+   "payer": "Meridian Mutual",
+   "payerKind": "Commercial portal printout",
+   "hard": "One line in hours (HR), the rest in units",
+   "sample": false,
+   "fields": 10,
+   "correct": 10,
+   "wrong": 0,
+   "caught": 0,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 0,
+   "pass": true,
+   "ms": 6041,
+   "firstMs": 791,
+   "costUsd": 0.000409,
+   "tokens": {
+    "input": 750,
+    "output": 515
+   },
+   "misses": [],
+   "flags": []
+  },
+  {
+   "id": "baker",
+   "client": "Zoe Baker",
+   "payer": "Lone Star Community Care",
+   "payerKind": "Medicaid MCO",
+   "hard": "Fax copy: a letter I inside the reference number",
+   "sample": false,
+   "fields": 10,
+   "correct": 9,
+   "wrong": 1,
+   "caught": 1,
+   "silent": 0,
+   "falseFlags": 0,
+   "flagged": 1,
+   "pass": true,
+   "ms": 12197,
+   "firstMs": 821,
+   "costUsd": 0.000375,
+   "tokens": {
+    "input": 870,
+    "output": 349
+   },
+   "misses": [
+    {
+     "field": "auth_number",
+     "label": "Auth number",
+     "value": "LSC-PA-2026-12I466",
+     "expected": "LSC-PA-2026-121466",
+     "ok": false,
+     "flagged": true
+    }
+   ],
+   "flags": [
+    {
+     "field": "auth_number",
+     "label": "Auth number",
+     "code": "ocr",
+     "text": "A letter O or I sits among digits: check it against the card or the payer portal"
+    }
+   ]
+  }
+ ]
+}
