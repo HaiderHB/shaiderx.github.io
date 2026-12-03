@@ -1,0 +1,69 @@
+<template>
+  <!-- Finni Health launch film (kit 2.1, launch format). Clip `flow`, recorded 2026-12-03 at 1360x765 CSS px, 2x device pixels, from a production build of the demo with no key (preview mode): the letter read replays a run recorded through the real extract route on 2026-12-03 (the page replays it 2x faster and says so), the re-auth draft replays a run recorded through the real reauth route the same day. Footage plays at 1x; every hold is real footage.
+       HERO 10.4-31.1 s (scene time = film time - 10.4). H1 Replay the recorded read (click 0.22 s), fields stream in with their line chips (done 4.07 s); H2 the two letter lines that disagree; H3 the flag and its two choices; H4 Use 04/05/2027 (click 1.13 s, confirmed 1.2 s). -->
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--kit-ground);
+    }
+  </style>
+  <div id="root" data-composition-id="hero" data-width="1920" data-height="1080">
+    <div id="hero-stage" class="kit-stage" data-layout-allow-overflow>
+      <div id="hero-cam" class="kit-cam">
+        <video id="hero-v1" class="clip kit-footage" src="assets/footage/flow.mp4" data-kit-clip="flow" data-start="0" data-duration="7.0" data-media-start="7.9" data-kit-lands="4.07" data-kit-read="8" data-track-index="0" muted playsinline></video>
+        <video id="hero-v2" class="clip kit-footage" src="assets/footage/flow.mp4" data-kit-clip="flow" data-start="7.0" data-duration="4.8" data-media-start="12.4" data-kit-lands="0" data-kit-read="10" data-track-index="0" muted playsinline></video>
+        <video id="hero-v3" class="clip kit-footage" src="assets/footage/flow.mp4" data-kit-clip="flow" data-start="11.8" data-duration="4.1" data-media-start="18" data-kit-lands="0" data-kit-read="12" data-track-index="0" muted playsinline></video>
+        <video id="hero-v4" class="clip kit-footage" src="assets/footage/flow.mp4" data-kit-clip="flow" data-start="15.9" data-duration="4.8" data-media-start="21.4" data-kit-lands="1.2" data-kit-read="5" data-track-index="0" muted playsinline></video>
+        <div id="hero-spot-1" class="clip kit-spot" data-start="0" data-duration="7.0" data-kit-focus='fieldsZone' data-kit-pad="10" data-track-index="2" data-layout-allow-overlap data-layout-allow-occlusion><div class="kit-spot-box"></div></div>
+        <div id="hero-spot-2" class="clip kit-spot" data-start="7.0" data-duration="4.8" data-kit-focus='linesZone' data-kit-pad="10" data-track-index="2" data-layout-allow-overlap data-layout-allow-occlusion><div class="kit-spot-box"></div></div>
+        <div id="hero-spot-3" class="clip kit-spot" data-start="11.8" data-duration="4.1" data-kit-focus='flagZone' data-kit-pad="10" data-track-index="2" data-layout-allow-overlap data-layout-allow-occlusion><div class="kit-spot-box"></div></div>
+        <div id="hero-spot-4" class="clip kit-spot" data-start="15.9" data-duration="4.8" data-kit-focus='flagZone' data-kit-pad="10" data-track-index="2" data-layout-allow-overlap data-layout-allow-occlusion><div class="kit-spot-box"></div></div>
+      </div>
+    </div>
+    <script type="application/json" class="kit-shots">
+      [
+        {
+          "t": 0,
+          "focus": "fieldsZone",
+          "maxZoom": 1.7,
+          "cut": true,
+          "window": [0, 7.0],
+          "label": "H1 fields stream in, each citing its line"
+        },
+        {
+          "t": 7.0,
+          "focus": "linesZone",
+          "maxZoom": 1.6,
+          "cut": true,
+          "window": [7.0, 11.8],
+          "label": "H2 line 15 and line 25 disagree"
+        },
+        {
+          "t": 11.8,
+          "focus": "flagZone",
+          "maxZoom": 1.9,
+          "cut": true,
+          "window": [11.8, 15.9],
+          "label": "H3 the flag and its two choices"
+        },
+        {
+          "t": 15.9,
+          "focus": "flagZone",
+          "maxZoom": 1.9,
+          "cut": true,
+          "window": [15.9, 20.7],
+          "label": "H4 one tap confirms the end date"
+        }
+      ]
+    </script>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      Kit.scene.footage({ id: "hero", tl });
+      window.__timelines["hero"] = tl;
+    })();
+  </script>
+</template>

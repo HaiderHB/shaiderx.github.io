@@ -1,0 +1,72 @@
+<template>
+  <!-- Finni Health launch captions (kit 2.1). Captions-local time = film time. One cue per shot, one line, <= 8 words,
+       on screen >= max(2.5, 0.5 + 0.6 x words) s and <= 7 s; each cue starts on the cut of its shot. -->
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1920" data-height="1080">
+    <div id="cap-band-hook" class="clip" data-start="0" data-duration="4.4" data-track-index="0" data-layout-ignore><div class="kit-band kit-band2"></div></div>
+    <div id="cap-band" class="clip" data-start="10.4" data-duration="48.7" data-track-index="0" data-layout-ignore><div class="kit-band kit-band2"></div></div>
+    <div id="cap-chapters" class="clip kit-chapters" data-start="0" data-duration="59.1" data-track-index="2"
+      data-kit-chapters="The problem:0|Letter to record:10.4|Tracker:31.1|Re-auth:41.4" data-layout-ignore></div>
+
+    <!-- HOOK -->
+    <div id="cap-hook" class="clip kit-cap kit-cap3 kit-hook" data-start="0" data-duration="4.4" data-track-index="1">
+      <div class="kit-cap-head">Finni Health: prior auths *without spreadsheets*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Prototype · example run</span></div>
+    </div>
+
+    <!-- HERO 10.4-31.1 -->
+    <div id="cap-h1" class="clip kit-cap kit-cap3" data-start="10.4" data-duration="7.0" data-track-index="1">
+      <div class="kit-cap-head">Each field cites its *line in the letter*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Recorded run, replayed 2x faster</span></div>
+    </div>
+    <div id="cap-h2" class="clip kit-cap kit-cap3" data-start="17.4" data-duration="4.8" data-track-index="1">
+      <div class="kit-cap-head">The letter gives *two different* end dates</div>
+    </div>
+    <div id="cap-h3" class="clip kit-cap kit-cap3" data-start="22.2" data-duration="4.1" data-track-index="1">
+      <div class="kit-cap-head">So it *asks* instead of guessing</div>
+    </div>
+    <div id="cap-h4" class="clip kit-cap kit-cap3" data-start="26.3" data-duration="4.8" data-track-index="1">
+      <div class="kit-cap-head">One tap, and the record is *confirmed*</div>
+    </div>
+
+    <!-- FEATURE 2: tracker 31.1-41.4 -->
+    <div id="cap-f2a" class="clip kit-cap kit-cap3" data-start="31.1" data-duration="5.1" data-track-index="1">
+      <div class="kit-cap-head">It flags sessions the payer *won't pay*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Sample schedule, computed in code</span></div>
+    </div>
+    <div id="cap-f2b" class="clip kit-cap kit-cap3" data-start="36.2" data-duration="5.2" data-track-index="1">
+      <div class="kit-cap-head">And approved units about to *go unused*</div>
+    </div>
+
+    <!-- FEATURE 3: re-auth 41.4-53.1 -->
+    <div id="cap-f3a" class="clip kit-cap kit-cap3" data-start="41.4" data-duration="7.0" data-track-index="1">
+      <div class="kit-cap-head">Expiring soon? The re-auth is *drafted for review*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Example run · nothing is sent</span></div>
+    </div>
+    <div id="cap-f3b" class="clip kit-cap kit-cap3" data-start="48.4" data-duration="4.7" data-track-index="1">
+      <div class="kit-cap-head">Code checks *every number* in it</div>
+    </div>
+
+    <!-- PROOF 53.1-59.1 -->
+    <div id="cap-proof" class="clip kit-cap kit-cap3 kit-proof" data-start="53.1" data-duration="6" data-track-index="1">
+      <div class="kit-stats">
+        <span class="kit-stat"><span class="kit-stat-n">148/150</span><span class="kit-stat-l">fields read right</span></span>
+        <span class="kit-stat"><span class="kit-stat-n">0</span><span class="kit-stat-l">wrong values unflagged</span></span>
+      </div>
+      <div class="kit-hood">An LLM reads · code checks every field and runs the tracker</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      Kit.captions.animate(tl, "captions");
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>
