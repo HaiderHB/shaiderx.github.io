@@ -1,0 +1,68 @@
+<template>
+  <!-- Vena Solutions launch captions (kit 2.1). Captions-local time = film time. One cue per shot, one line, <= 8 words,
+       on screen >= max(2.5, 0.5 + 0.6 x words) s and <= 7 s; each cue starts on the cut of its shot. -->
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1920" data-height="1080">
+    <div id="cap-band-hook" class="clip" data-start="0" data-duration="4.8" data-track-index="0" data-layout-ignore><div class="kit-band kit-band2"></div></div>
+    <div id="cap-band" class="clip" data-start="10.8" data-duration="43.6" data-track-index="0" data-layout-ignore><div class="kit-band kit-band2"></div></div>
+    <div id="cap-chapters" class="clip kit-chapters" data-start="0" data-duration="54.4" data-track-index="2"
+      data-kit-chapters="The problem:0|March close:10.8|Write gate:32.8|Figure check:42.7" data-layout-ignore></div>
+
+    <!-- HOOK -->
+    <div id="cap-hook" class="clip kit-cap kit-cap3 kit-hook" data-start="0" data-duration="4.8" data-track-index="1">
+      <div class="kit-cap-head">Vena month-end commentary, *drafted and cited*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Prototype · recorded run</span></div>
+    </div>
+
+    <!-- HERO 10.8-32.8 -->
+    <div id="cap-hero-1" class="clip kit-cap kit-cap3" data-start="10.8" data-duration="7" data-track-index="1">
+      <div class="kit-cap-head">Each variance traced to the *invoice* behind it</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Recorded run, replayed 3x faster</span></div>
+    </div>
+    <div id="cap-hero-2" class="clip kit-cap kit-cap3" data-start="17.8" data-duration="5.7" data-track-index="1">
+      <div class="kit-cap-head">A *cited draft* waits for your approval</div>
+    </div>
+    <div id="cap-hero-3" class="clip kit-cap kit-cap3" data-start="23.5" data-duration="4.7" data-track-index="1">
+      <div class="kit-cap-head">You approve, then it is *written*</div>
+    </div>
+    <div id="cap-hero-4" class="clip kit-cap kit-cap3" data-start="28.2" data-duration="4.6" data-track-index="1">
+      <div class="kit-cap-head">The audit log records *every write*</div>
+    </div>
+
+    <!-- FEATURE2 32.8-42.7 -->
+    <div id="cap-feature2-1" class="clip kit-cap kit-cap3" data-start="32.8" data-duration="4.9" data-track-index="1">
+      <div class="kit-cap-head">Outside your scope? Code *blocks the write*</div>
+    </div>
+    <div id="cap-feature2-2" class="clip kit-cap kit-cap3" data-start="37.7" data-duration="5" data-track-index="1">
+      <div class="kit-cap-head">Hidden instructions in a vendor note: *ignored*</div>
+    </div>
+
+    <!-- FEATURE3 42.7-48.3 -->
+    <div id="cap-feature3-1" class="clip kit-cap kit-cap3" data-start="42.7" data-duration="5.6" data-track-index="1">
+      <div class="kit-cap-head">A number no tool returned gets *blocked*</div>
+      <div class="kit-cap-tags"><span class="kit-chip">Recorded run</span></div>
+    </div>
+
+    <!-- PROOF 48.3-54.4 -->
+    <div id="cap-proof" class="clip kit-cap kit-cap3 kit-proof" data-start="48.3" data-duration="6.1" data-track-index="1">
+      <div class="kit-stats">
+        <span class="kit-stat"><span class="kit-stat-n">17/18</span><span class="kit-stat-l">eval cases pass</span></span>
+        <span class="kit-stat"><span class="kit-stat-n">$0.0017</span><span class="kit-stat-l">per close run</span></span>
+      </div>
+      <div class="kit-hood">An LLM drafts · code ranks, traces, checks every figure and gates writes</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      Kit.captions.animate(tl, "captions");
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

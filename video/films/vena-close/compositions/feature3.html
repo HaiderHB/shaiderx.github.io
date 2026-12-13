@@ -1,0 +1,42 @@
+<template>
+  <!-- Vena Solutions launch film (kit 2.1, launch format). Clip `flow`, recorded 2026-12-13 at 1360x765 CSS px, 2x device pixels, from a production build of the demo with no key (preview mode): the close replays a run recorded through the real close route on 2026-12-13 (the page replays it 3x faster and says so); the Q1 question replays a run recorded through the real ask route the same day. Footage plays at 1x; every hold is real footage.
+       FEATURE 42.7-48.3 s (scene time = film time - 42.7). F2 the answer: 3% struck out as BLOCKED. -->
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--kit-ground);
+    }
+  </style>
+  <div id="root" data-composition-id="feature3" data-width="1920" data-height="1080">
+    <div id="feature3-stage" class="kit-stage" data-layout-allow-overflow>
+      <div id="feature3-cam" class="kit-cam">
+        <video id="feature3-v1" class="clip kit-footage" src="assets/footage/flow.mp4" data-kit-clip="flow" data-start="0" data-duration="5.6" data-media-start="59.07" data-kit-lands="0" data-kit-read="15" data-track-index="0" muted playsinline></video>
+        <div id="feature3-spot-1" class="clip kit-spot" data-start="0" data-duration="5.6" data-kit-focus='answerZone' data-kit-pad="10" data-track-index="2" data-layout-allow-overlap data-layout-allow-occlusion><div class="kit-spot-box"></div></div>
+      </div>
+    </div>
+    <script type="application/json" class="kit-shots">
+      [
+        {
+          "t": 0,
+          "focus": "answerZone",
+          "maxZoom": 1.6,
+          "cut": true,
+          "window": [
+            0,
+            5.6
+          ],
+          "label": "F2 the answer: 3% struck out as BLOCKED"
+        }
+      ]
+    </script>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      Kit.scene.footage({ id: "feature3", tl });
+      window.__timelines["feature3"] = tl;
+    })();
+  </script>
+</template>

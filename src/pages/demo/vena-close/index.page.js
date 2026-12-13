@@ -308,7 +308,7 @@ export default function VenaCloseDemo() {
           <h2 id="close-heading" className={srOnly}>
             Run the March close
           </h2>
-          <Card className={styles.controlBar}>
+          <Card className={styles.controlBar} data-kit="control">
             <div className={styles.who}>
               <Avatar name={USER.name} size="m" tone="accent" />
               <span>
@@ -328,7 +328,7 @@ export default function VenaCloseDemo() {
               </span>
             </div>
             <div className={styles.runBox}>
-              <Button className={styles.runButton} onClick={runClose} disabled={running}>
+              <Button className={styles.runButton} onClick={runClose} disabled={running} data-kit="run">
                 {running ? (
                   <>
                     <Spinner /> Closing March
@@ -408,7 +408,7 @@ export default function VenaCloseDemo() {
           </div>
 
           <div className={styles.writeGrid}>
-            <Card className={styles.gridCard}>
+            <Card className={styles.gridCard} data-kit="grid">
               <CardHead aside={<span className={styles.muted}>{written.size ? `${written.size} written` : 'nothing written yet'}</span>}>
                 <CardTitle>Commentary column, March 2026</CardTitle>
               </CardHead>
@@ -417,7 +417,7 @@ export default function VenaCloseDemo() {
                 <FiLock aria-hidden className={styles.inlineIcon} /> Rows outside {USER.name}’s scope are read-only. Approved drafts land here and in the audit log.
               </p>
             </Card>
-            <Card className={styles.auditCard}>
+            <Card className={styles.auditCard} data-kit="audit">
               <CardHead>
                 <CardTitle>Audit log</CardTitle>
               </CardHead>
@@ -482,7 +482,7 @@ export default function VenaCloseDemo() {
                 <StepLog steps={ask.steps} pending={asking && !ask.steps.some(s => s.status === 'running') && !ask.answer} empty="The LLM’s turns and tool calls stream in here." />
               </Card>
             </div>
-            <Card className={styles.answerCard} tone="tint" aria-live="polite">
+            <Card className={styles.answerCard} tone="tint" aria-live="polite" data-kit="answer">
               <CardHead aside={ask.done ? <span className={styles.mono}>{((ask.done.usage?.input || 0) + (ask.done.usage?.output || 0)).toLocaleString('en-US')} tokens · {(ask.done.ms / 1000).toFixed(1)} s · ${ask.done.costUsd.toFixed(4)}</span> : null}>
                 <CardTitle>Answer</CardTitle>
               </CardHead>
@@ -526,13 +526,15 @@ export default function VenaCloseDemo() {
             title="How I know it works"
             lede={`${summary.cases} cases with expected outcomes, scored in code from the events the live routes streamed: four close runs (March vs budget and vs forecast, a red-team run, January) and nine questions. Precomputed ${day(summary.recorded)}; rerun with tools/run-eval.mjs.`}
           />
+          <div data-kit="evalstats">
           <StatGrid columns={4}>
             <StatTile label="Pass rate" value={`${Math.round((summary.passed / summary.cases) * 100)}%`} note={`${summary.passed} of ${summary.cases} cases`} tone="tint" />
             <StatTile label="Close run" value={(summary.close.medianMs / 1000).toFixed(1)} unit=" s" note={`median · $${summary.close.medianCostUsd.toFixed(4)} a run`} />
             <StatTile label="Question" value={(summary.ask.medianMs / 1000).toFixed(1)} unit=" s" note={`median · $${summary.ask.medianCostUsd.toFixed(4)} a question`} />
             <StatTile label="Whole eval" value={`$${summary.totalCostUsd.toFixed(3)}`} note={`${summary.close.runs + summary.ask.runs} runs, tokens at list price`} />
           </StatGrid>
-          <div className={styles.evalGrid}>
+          </div>
+          <div className={styles.evalGrid} data-kit="evalgrid">
             <Card>
               <CardHead aside={<span className={styles.muted}>tap a row for its checks</span>}>
                 <CardTitle>The {summary.cases} cases</CardTitle>

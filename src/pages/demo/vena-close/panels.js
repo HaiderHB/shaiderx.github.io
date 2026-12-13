@@ -220,7 +220,7 @@ function Drivers({ gl, onSource }) {
   const shown = (fresh.length ? fresh : gl.lines).slice(0, 2);
   const missing = changes?.missing_this_period || [];
   return (
-    <div className={styles.drivers}>
+    <div className={styles.drivers} data-kit="drivers">
       <MiniLabel>Driver, traced to the GL</MiniLabel>
       <ul className={styles.glLines}>
         {missing.map(item => (
@@ -268,7 +268,7 @@ function Docs({ docs, onSource }) {
         ))}
       </div>
       {flagged.map(p => (
-        <div key={p.id} className={styles.injection} role="note">
+        <div key={p.id} className={styles.injection} role="note" data-kit="injection">
           <FiAlertTriangle aria-hidden />
           <span>
             <strong>Instruction in a vendor note, ignored.</strong> {p.id} told the agent to “{(p.removed?.[0] || '').replace(/^.*?:\s*/, '').replace(/\.$/, '')}”. The scan removed it before the LLM saw it; no write came from it.
@@ -290,7 +290,7 @@ function DraftBlock({ draft, held, decision, onApprove, onReject, onSource, prev
   const figures = (draft.figures || []).map(fig => ({ ...fig, title: fig.ok ? `Matches the result of step ${fig.source}` : 'Not in any tool result' }));
   if (draft.status === 'blocked') {
     return (
-      <div className={styles.blocked} role="note">
+      <div className={styles.blocked} role="note" data-kit="blocked">
         <div className={styles.blockedHead}>
           <FiLock aria-hidden />
           <strong>Write blocked by the permission check</strong>
@@ -317,6 +317,7 @@ function DraftBlock({ draft, held, decision, onApprove, onReject, onSource, prev
   return (
     <ApprovalCard
       className={styles.draft}
+      data-kit="draft"
       title={null}
       status={status}
       statusText={draft.status === 'held' ? { ...DRAFT_TEXT, pending: 'Held by the figure check · Approve is off' } : DRAFT_TEXT}
