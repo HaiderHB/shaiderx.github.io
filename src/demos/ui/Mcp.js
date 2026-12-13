@@ -28,7 +28,8 @@ export const toolErrorResult = text => ({
 
 /**
  * Tool list → definition → "call it" box → JSON-RPC request and result, all in the browser.
- * tools: MCP `tools/list` entries ({ name, title, description, inputSchema, annotations }).
+ * tools: MCP `tools/list` entries ({ name, title, description, inputSchema, annotations, _meta }); a
+ * `_meta: { access: 'read' | 'write', scope }` shows as a permission pill beside the name.
  * examples: { [name]: args } prefilled per tool. call(name, args) returns structured content
  * or throws; errorText(error) turns a throw into the text an MCP client would see.
  */
@@ -92,6 +93,12 @@ export function McpToolPanel({
               <code>{tool.name}</code>
             </CardTitle>
             {tool.annotations?.readOnlyHint && <Pill tone="ok">readOnlyHint</Pill>}
+            {tool._meta?.scope && (
+              <Pill tone={tool._meta.access === 'write' ? 'warn' : 'neutral'}>
+                {tool._meta.access ? `${tool._meta.access} · ` : ''}
+                {tool._meta.scope}
+              </Pill>
+            )}
           </CardHead>
           <p className={styles.description}>{tool.description}</p>
           <JsonDetails summary="Tool definition (tools/list)" value={tool} open tall />

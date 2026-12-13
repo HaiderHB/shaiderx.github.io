@@ -72,7 +72,7 @@ import {
 import { ApprovalCard, AuditTrail, ChatThread, DocumentScan, McpCallLog, RequestLog, ScheduleStrip, SheetGrid } from 'demos/ui';
 import { CheckList, FieldMap, ToolCall, ToolCallList } from 'demos/ui';
 import { TraceWaterfall } from 'demos/ui';
-import { SourceText, UsageBar } from 'demos/ui';
+import { FigureText, SourceText, UsageBar } from 'demos/ui';
 import Head from 'next/head';
 import { useState } from 'react';
 import {
@@ -1475,6 +1475,20 @@ export default function UiGallery() {
               <UsageBar used={44} booked={12} budget={104} pace={0.85} tone="warn" label="44 used, 12 booked of 104" />
               <UsageBar used={666} booked={1512} budget={2080} pace={0.3} label="Booked past the budget" />
             </div>
+          </Specimen>
+          <Specimen name="FigureText" note="figures checked against tool results: verified chips, one blocked">
+            <FigureText
+              text="Over budget by $84K (+374%): the HVAC agreement ($61.4K) plus a chiller repair; the other $2K is recurring."
+              figures={[
+                ['$84K', true],
+                ['+374%', true],
+                ['$61.4K', true],
+                ['$2K', false],
+              ].map(([raw, ok]) => {
+                const start = 'Over budget by $84K (+374%): the HVAC agreement ($61.4K) plus a chiller repair; the other $2K is recurring.'.indexOf(raw);
+                return { start, end: start + raw.length, ok, title: ok ? 'From a tool result' : 'Not in any tool result' };
+              })}
+            />
           </Specimen>
         </Group>
       </div>

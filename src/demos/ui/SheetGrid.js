@@ -36,8 +36,10 @@ function spillFrom(row, index, numericSet) {
  * row numbers, one per row, for an excerpt that skips (a header, then rows 13-15);
  * activeLine: the row to highlight; cells: { "B14": 'accent' | 'ok' | 'warn' | 'bad' } marks single
  * cells; struck: row numbers shown struck through (dropped rows); numeric: column indexes to
- * right-align; columns: how many columns to draw (default: the widest row); label: aria label.
- * Like Excel, a text cell spills over the empty non-numeric cells to its right (a title line).
+ * right-align; wrap: column indexes whose text wraps (a commentary column) instead of running on;
+ * columns: how many columns to draw (default: the widest row); label: aria label.
+ * Cells may be nodes (an icon beside the text). Like Excel, a text cell spills over the empty
+ * non-numeric cells to its right (a title line).
  * Scrolls sideways inside its own box on narrow screens; --uiSheetHeight caps the height.
  */
 export function SheetGrid({
@@ -48,6 +50,7 @@ export function SheetGrid({
   cells = {},
   struck = [],
   numeric = [],
+  wrap = [],
   columns,
   label = 'Spreadsheet excerpt',
   className,
@@ -55,6 +58,7 @@ export function SheetGrid({
   const width = columns || Math.max(1, ...rows.map(row => row.length));
   const struckSet = new Set(struck);
   const numericSet = new Set(numeric);
+  const wrapSet = new Set(wrap);
   return (
     <div className={classes(styles.sheet, className)} role="region" aria-label={label} tabIndex={0}>
       <table className={styles.table}>
@@ -91,6 +95,7 @@ export function SheetGrid({
                       colSpan={span > 1 ? span : undefined}
                       data-mark={cells[ref] || undefined}
                       data-numeric={numericSet.has(index) || undefined}
+                      data-wrap={wrapSet.has(index) || undefined}
                       title={ref}
                     >
                       {row[index] ?? ''}

@@ -69,6 +69,7 @@ export { SheetGrid } from './SheetGrid';
 export { TraceWaterfall } from './TraceWaterfall';
 export { SourceText } from './SourceText';
 export { UsageBar } from './UsageBar';
+export { FigureText } from './FigureText';
 
 /** Class that defines the --ui* tokens; DemoLayout applies it to every demo. */
 export const tokens = tokenStyles.tokens;

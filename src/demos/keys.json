@@ -282,5 +282,19 @@
       "created": "2026-12-03",
       "expires": "2027-01-17"
     }
+  ],
+  "vena-close": [
+    {
+      "hash": "e2c2302820476cd6eea119ab080fa84385adab15f008828d1d9c19920815455c",
+      "label": "Jyoti Bodhwani, LinkedIn, 2026-12-13",
+      "created": "2026-12-13",
+      "expires": "2027-01-27"
+    },
+    {
+      "hash": "2f034ea491ea1f62c5413c92a70fa87e511073f1cf937cd748c26f31ac2b9340",
+      "label": "Haider review 2026-12-13",
+      "created": "2026-12-13",
+      "expires": "2027-01-27"
+    }
   ]
 }
